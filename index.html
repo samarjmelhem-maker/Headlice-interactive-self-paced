@@ -1,0 +1,1582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Head Lice — Therapy &amp; Preparations · Interactive Module</title>
+<meta name="description" content="Interactive learning module on the pharmacologic management of head lice (Pediculosis capitis) — therapy and preparations. Parapharmaceuticals, University of Jordan.">
+<style>
+/* ============================================================
+   HEAD LICE INTERACTIVE MODULE
+   Course: Parapharmaceuticals · Dr. Samar J. Melhem
+   Palette: purple · white · green · baby blue
+   ============================================================ */
+:root{
+  --purple:#6a4c93;
+  --purple-deep:#4b2e83;
+  --purple-mid:#8464b4;
+  --purple-soft:#efe9f7;
+  --purple-tint:#f7f4fc;
+  --blue:#4ea8de;
+  --blue-baby:#8ecae6;
+  --blue-soft:#e6f4fb;
+  --blue-tint:#f2fafd;
+  --green:#2a9d8f;
+  --green-deep:#1b7a6e;
+  --green-bright:#43aa8b;
+  --green-soft:#e5f5f0;
+  --green-tint:#f1faf6;
+  --amber:#e9a23b;
+  --amber-soft:#fdf3e2;
+  --red:#e05252;
+  --red-soft:#fbe9e9;
+  --ink:#2b2440;
+  --ink-soft:#5b5470;
+  --line:#e7e2f0;
+  --white:#ffffff;
+  --shadow:0 6px 22px rgba(75,46,131,.10);
+  --shadow-lg:0 14px 40px rgba(75,46,131,.16);
+  --radius:16px;
+  --radius-sm:11px;
+  --maxw:980px;
+  --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);line-height:1.6;
+  background:
+    radial-gradient(1200px 500px at 12% -8%, #f0e9fb 0%, rgba(240,233,251,0) 60%),
+    radial-gradient(1000px 460px at 100% 0%, #e6f4fb 0%, rgba(230,244,251,0) 55%),
+    linear-gradient(180deg,#faf8fe 0%, #f6faf9 100%);
+  -webkit-text-size-adjust:100%;
+}
+a{color:var(--purple);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* ---------- SKIP LINK ---------- */
+.skip{position:absolute;left:-999px;top:0;background:var(--purple);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:200}
+.skip:focus{left:0}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,var(--purple-deep) 0%, var(--purple) 45%, #5f8fbf 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%, rgba(142,202,230,.55), rgba(67,170,139,.12) 70%, transparent 72%);
+}
+.hero-inner{position:relative;z-index:2;padding:40px 20px 34px}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:6px 13px;border-radius:100px;backdrop-filter:blur(3px)}
+.hero h1{font-size:2.15rem;line-height:1.15;margin:16px 0 6px;font-weight:800;letter-spacing:-.5px}
+.hero h1 .sci{font-weight:500;font-style:italic;opacity:.9;font-size:1.35rem;display:block;margin-top:4px}
+.hero .lead{font-size:1.05rem;max-width:640px;opacity:.95;margin:10px 0 18px}
+.cred{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:.9rem;opacity:.96;border-top:1px solid rgba(255,255,255,.22);padding-top:16px;margin-top:6px}
+.cred b{font-weight:700}
+.chips-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.hero-chip{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:7px 13px;border-radius:100px;font-size:.82rem;font-weight:600}
+.hero-chip .dot{width:8px;height:8px;border-radius:50%;background:var(--green-bright)}
+
+/* ---------- STICKY NAV + PROGRESS ---------- */
+.nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);box-shadow:0 2px 12px rgba(75,46,131,.05)}
+.nav-inner{max-width:var(--maxw);margin:0 auto;display:flex;align-items:center;gap:12px;padding:9px 20px}
+.nav-title{font-weight:800;color:var(--purple-deep);font-size:.92rem;white-space:nowrap}
+.nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;flex:1;padding-bottom:2px}
+.nav-links a{font-size:.8rem;font-weight:600;color:var(--ink-soft);padding:6px 11px;border-radius:100px;white-space:nowrap;transition:.15s}
+.nav-links a:hover{background:var(--purple-soft);color:var(--purple-deep);text-decoration:none}
+.nav-links a.active{background:var(--purple);color:#fff}
+.progress-shell{height:6px;background:var(--purple-soft)}
+.progress-bar{height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--blue-baby),var(--purple-mid));transition:width .4s ease}
+
+/* ---------- SECTIONS ---------- */
+main{padding:26px 0 60px}
+.section{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:26px 26px 28px;margin:0 0 24px;scroll-margin-top:74px}
+.sec-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:6px}
+.sec-num{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-weight:800;font-size:1.15rem;color:#fff;
+  background:linear-gradient(135deg,var(--purple),var(--purple-mid));box-shadow:0 6px 16px rgba(106,76,147,.32)}
+.sec-meta{flex:1}
+.sec-kicker{font-size:.71rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--green-deep)}
+.sec-title{font-size:1.42rem;font-weight:800;color:var(--purple-deep);margin:2px 0 0;letter-spacing:-.3px}
+.time-pill{flex:none;font-size:.74rem;font-weight:700;color:var(--blue);background:var(--blue-soft);border:1px solid #cfe9f5;
+  padding:5px 11px;border-radius:100px;white-space:nowrap}
+.sec-intro{color:var(--ink-soft);margin:12px 0 18px;font-size:1rem}
+.divider{height:1px;background:var(--line);margin:22px 0}
+
+h3.blocktitle{font-size:1.08rem;color:var(--purple-deep);margin:22px 0 10px;display:flex;align-items:center;gap:9px}
+h3.blocktitle::before{content:"";width:6px;height:20px;border-radius:4px;background:linear-gradient(180deg,var(--green),var(--blue-baby))}
+
+/* ---------- CALLOUTS ---------- */
+.callout{border-radius:var(--radius-sm);padding:14px 16px 14px 46px;position:relative;margin:14px 0;font-size:.95rem}
+.callout .ic{position:absolute;left:14px;top:14px;font-size:1.15rem;line-height:1}
+.callout b{font-weight:700}
+.tip{background:var(--green-tint);border:1px solid #cdeadf;color:#17513f}
+.tip b{color:var(--green-deep)}
+.pearl{background:var(--purple-tint);border:1px solid #e4dbf3;color:#43356b}
+.pearl b{color:var(--purple-deep)}
+.warn{background:var(--red-soft);border:1px solid #f2cccc;color:#8f2f2f}
+.warn b{color:var(--red)}
+.note{background:var(--blue-tint);border:1px solid #d4ecf7;color:#215a72}
+.note b{color:var(--blue)}
+.clarify{background:var(--amber-soft);border:1px solid #f2ddb4;color:#8a5a12}
+.clarify b{color:#b9791a}
+
+/* ---------- AGENT CARDS ---------- */
+.agent-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:16px 0}
+.agent{border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;background:#fff;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.agent-top{padding:14px 16px;color:#fff;position:relative}
+.agent-top.otc{background:linear-gradient(135deg,var(--green),var(--green-bright))}
+.agent-top.rx{background:linear-gradient(135deg,var(--purple),var(--purple-mid))}
+.agent-top.oral{background:linear-gradient(135deg,#b5642e,#d98a4a)}
+.agent-name{font-weight:800;font-size:1.08rem}
+.agent-sub{font-size:.8rem;opacity:.92;margin-top:2px}
+.agent-flag{position:absolute;top:12px;right:12px;font-size:.66rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);padding:3px 8px;border-radius:100px}
+.agent-body{padding:14px 16px;font-size:.9rem;flex:1}
+.agent-row{display:flex;gap:9px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.agent-row:last-child{border-bottom:none}
+.agent-row .k{flex:none;width:96px;font-weight:700;color:var(--ink-soft);font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;padding-top:1px}
+.agent-row .v{flex:1}
+.ovi{display:inline-block;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:100px}
+.ovi.yes{background:var(--green-soft);color:var(--green-deep)}
+.ovi.no{background:var(--red-soft);color:var(--red)}
+.ovi.part{background:var(--amber-soft);color:#b9791a}
+
+/* ---------- TABLE ---------- */
+.tbl-scroll{overflow-x:auto;margin:14px 0;border-radius:var(--radius-sm);border:1px solid var(--line)}
+table.data{border-collapse:collapse;width:100%;font-size:.86rem;min-width:560px}
+table.data th{background:var(--purple-deep);color:#fff;text-align:left;padding:10px 12px;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}
+table.data td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.data tr:nth-child(even) td{background:var(--purple-tint)}
+table.data tr:last-child td{border-bottom:none}
+
+/* ---------- INTERACTIVE SHELL ---------- */
+.activity{border:2px solid var(--purple-soft);border-radius:var(--radius);background:linear-gradient(180deg,#fbf9ff,#f4f9fb);
+  padding:18px 18px 20px;margin:20px 0}
+.activity-head{display:flex;align-items:center;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.activity-badge{font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,var(--blue),var(--purple-mid));padding:4px 10px;border-radius:100px}
+.activity-badge.drag{background:linear-gradient(135deg,var(--green),var(--green-bright))}
+.activity-badge.match{background:linear-gradient(135deg,#d98a4a,#e9a23b)}
+.activity-badge.pick{background:linear-gradient(135deg,var(--blue),var(--blue-baby))}
+.activity-badge.quiz{background:linear-gradient(135deg,var(--purple),var(--purple-mid))}
+.activity-badge.tool{background:linear-gradient(135deg,var(--green-deep),var(--blue))}
+.activity-title{font-weight:800;color:var(--purple-deep);font-size:1.05rem}
+.activity-desc{font-size:.9rem;color:var(--ink-soft);margin:4px 0 14px}
+
+/* ---------- CHIPS + SLOTS (drag/click) ---------- */
+.chip-bank{display:flex;flex-wrap:wrap;gap:9px;padding:12px;background:#fff;border:1px dashed var(--purple-mid);border-radius:12px;min-height:54px;margin-bottom:14px}
+.chip-bank .bank-label{width:100%;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);margin-bottom:2px}
+.chip{cursor:grab;user-select:none;background:linear-gradient(135deg,#fff,#f3eefb);border:1.5px solid var(--purple-mid);color:var(--purple-deep);
+  padding:8px 13px;border-radius:100px;font-size:.86rem;font-weight:600;box-shadow:0 2px 6px rgba(106,76,147,.12);transition:transform .1s, box-shadow .1s;touch-action:none}
+.chip:hover{transform:translateY(-1px);box-shadow:0 5px 12px rgba(106,76,147,.2)}
+.chip.picked{outline:3px solid var(--blue-baby);outline-offset:2px;transform:scale(1.04)}
+.chip.dragging{opacity:.5}
+.chip.locked{cursor:default;border-color:var(--green);background:var(--green-soft);color:var(--green-deep)}
+.slot-list{display:grid;gap:10px}
+.slot-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.slot-prompt{font-size:.92rem;font-weight:600;color:var(--ink)}
+.slot-prompt small{display:block;font-weight:400;color:var(--ink-soft);font-size:.8rem;margin-top:1px}
+.slot{min-width:150px;min-height:42px;border:2px dashed var(--blue-baby);border-radius:10px;display:flex;align-items:center;justify-content:center;gap:6px;
+  padding:5px 8px;background:var(--blue-tint);font-size:.84rem;color:var(--ink-soft);transition:.15s;text-align:center}
+.slot.over{background:var(--blue-soft);border-color:var(--blue);border-style:solid}
+.slot.filled{border-style:solid;border-color:var(--purple-mid);background:#fff}
+.slot.correct{border-color:var(--green);background:var(--green-soft)}
+.slot.incorrect{border-color:var(--red);background:var(--red-soft)}
+.slot .chip{margin:0}
+.slot-empty-hint{font-size:.8rem;opacity:.7}
+.slot.filled .slot-empty-hint,.slot:has(.chip) .slot-empty-hint{display:none}
+
+/* ---------- BUCKETS ---------- */
+.buckets{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.dropzone{border:2px dashed var(--blue-baby);border-radius:13px;background:var(--blue-tint);padding:10px 12px 12px;transition:.15s;min-height:120px}
+.dropzone.over{background:var(--blue-soft);border-color:var(--blue);border-style:solid}
+.dropzone h4{margin:0 0 8px;font-size:.9rem;color:var(--purple-deep);display:flex;align-items:center;gap:7px}
+.dropzone h4 .zi{min-width:24px;height:24px;padding:0 6px;border-radius:7px;display:inline-grid;place-items:center;color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.02em}
+.dropzone.z-otc h4 .zi{background:var(--green)}
+.dropzone.z-rx h4 .zi{background:var(--purple)}
+.zone-drop{display:flex;flex-wrap:wrap;gap:8px;min-height:70px;align-content:flex-start}
+.dropzone .zone-hint{font-size:.76rem;color:var(--ink-soft);opacity:.75;margin-top:4px}
+@media(max-width:680px){.buckets{grid-template-columns:1fr}}
+/* ---------- MATCH GAME ---------- */
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.match-col{display:grid;gap:9px}
+.match-col h4{margin:0 0 2px;font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.mitem{cursor:pointer;border:1.5px solid var(--line);border-radius:11px;padding:10px 12px;font-size:.88rem;font-weight:600;background:#fff;transition:.14s;position:relative}
+.mitem:hover{border-color:var(--purple-mid);background:var(--purple-tint)}
+.mitem.sel{border-color:var(--blue);background:var(--blue-soft);box-shadow:0 0 0 3px rgba(78,168,222,.18)}
+.mitem.done{cursor:default;border-color:var(--green);background:var(--green-soft);color:var(--green-deep)}
+.mitem.done::after{content:"✓";position:absolute;right:10px;top:50%;transform:translateY(-50%);color:var(--green);font-weight:800}
+.mitem.wrong{animation:shake .35s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.mitem .tag{display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:6px;background:var(--purple-soft);color:var(--purple-deep);font-size:.72rem;font-weight:800;margin-right:8px}
+
+/* ---------- QUIZ (MCQ / SATA) ---------- */
+.q{margin:0 0 6px}
+.q-stem{font-weight:700;color:var(--ink);margin:2px 0 4px;font-size:.98rem}
+.q-vignette{background:var(--blue-tint);border-left:4px solid var(--blue-baby);padding:11px 14px;border-radius:0 10px 10px 0;font-size:.92rem;margin:6px 0 12px;color:#274b5c}
+.q-tag{display:inline-block;font-size:.65rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--purple);background:var(--purple-soft);padding:3px 8px;border-radius:100px;margin-bottom:8px}
+.q-tag.sata{color:var(--green-deep);background:var(--green-soft)}
+.q-tag.calc{color:#b9791a;background:var(--amber-soft)}
+.opts{display:grid;gap:8px;margin:10px 0}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:11px;padding:10px 13px;cursor:pointer;transition:.13s;background:#fff;font-size:.92rem}
+.opt:hover{border-color:var(--purple-mid);background:var(--purple-tint)}
+.opt input{margin-top:3px;accent-color:var(--purple);flex:none;width:16px;height:16px}
+.opt .lab{flex:1}
+.opt.is-correct{border-color:var(--green);background:var(--green-soft)}
+.opt.is-wrong{border-color:var(--red);background:var(--red-soft)}
+.opt.is-correct::after{content:"✓ correct";margin-left:auto;color:var(--green-deep);font-weight:800;font-size:.76rem;align-self:center}
+.opt.is-missed::after{content:"✓ answer";margin-left:auto;color:var(--green-deep);font-weight:800;font-size:.76rem;align-self:center}
+.opt.is-wrong::after{content:"✕";margin-left:auto;color:var(--red);font-weight:800;align-self:center}
+.opt.dim{opacity:.6}
+
+/* ---------- SELECTS (choose from list) ---------- */
+.cloze{font-size:.98rem;line-height:2.2}
+.cloze select{font-family:var(--font);font-size:.9rem;font-weight:600;color:var(--purple-deep);border:1.5px solid var(--purple-mid);
+  background:var(--purple-tint);border-radius:8px;padding:4px 8px;margin:0 2px;cursor:pointer;max-width:100%}
+.cloze select.ok{border-color:var(--green);background:var(--green-soft);color:var(--green-deep)}
+.cloze select.bad{border-color:var(--red);background:var(--red-soft);color:var(--red)}
+
+/* ---------- SEQUENCE ---------- */
+.seq{display:grid;gap:8px;counter-reset:seq}
+.seq-item{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:11px;padding:9px 12px;font-size:.9rem}
+.seq-item .grip{flex:none;width:26px;height:26px;border-radius:7px;background:var(--purple-soft);color:var(--purple-deep);display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.seq-item .txt{flex:1}
+.seq-btns{display:flex;flex-direction:column;gap:3px}
+.seq-btns button{width:26px;height:20px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;font-size:.7rem;line-height:1;color:var(--purple)}
+.seq-btns button:hover{background:var(--purple-soft)}
+.seq-item.correct{border-color:var(--green);background:var(--green-soft)}
+.seq-item.incorrect{border-color:var(--red);background:var(--red-soft)}
+
+/* ---------- BUTTONS + FEEDBACK ---------- */
+.btn{display:inline-flex;align-items:center;gap:7px;border:none;border-radius:10px;padding:9px 18px;font-family:var(--font);font-size:.9rem;font-weight:700;
+  cursor:pointer;transition:.15s;background:linear-gradient(135deg,var(--purple),var(--purple-mid));color:#fff;box-shadow:0 4px 12px rgba(106,76,147,.25)}
+.btn:hover{transform:translateY(-1px);box-shadow:0 7px 16px rgba(106,76,147,.32)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:#fff;color:var(--purple-deep);border:1.5px solid var(--purple-mid);box-shadow:none}
+.btn.ghost:hover{background:var(--purple-soft)}
+.btn.green{background:linear-gradient(135deg,var(--green),var(--green-bright));box-shadow:0 4px 12px rgba(42,157,143,.28)}
+.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.feedback{margin-top:12px;border-radius:11px;padding:12px 14px 12px 44px;position:relative;font-size:.9rem;display:none}
+.feedback.show{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.feedback .ic{position:absolute;left:15px;top:12px;font-size:1.1rem}
+.feedback.good{background:var(--green-soft);border:1px solid #bfe6d8;color:#17513f}
+.feedback.bad{background:var(--red-soft);border:1px solid #f2cccc;color:#8f2f2f}
+.feedback.partial{background:var(--amber-soft);border:1px solid #f2ddb4;color:#8a5a12}
+.feedback b{font-weight:800}
+.score-tag{margin-left:auto;font-size:.82rem;font-weight:700;color:var(--ink-soft)}
+
+/* ---------- REVEAL / ACCORDION ---------- */
+.reveal{border:1px solid var(--line);border-radius:11px;margin:10px 0;overflow:hidden;background:#fff}
+.reveal summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--purple-deep);font-size:.92rem;list-style:none;display:flex;align-items:center;gap:8px}
+.reveal summary::-webkit-details-marker{display:none}
+.reveal summary::before{content:"▸";color:var(--green);transition:.2s;font-size:.9rem}
+.reveal[open] summary::before{transform:rotate(90deg)}
+.reveal summary:hover{background:var(--purple-tint)}
+.reveal .rc{padding:2px 14px 14px;font-size:.9rem;color:var(--ink-soft)}
+
+/* ---------- TOOLS (sliders) ---------- */
+.tool-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.tool-readout{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;margin:8px 0 4px}
+.tool-num{font-size:2.2rem;font-weight:800;color:var(--purple-deep);line-height:1}
+.tool-num small{font-size:.9rem;font-weight:600;color:var(--ink-soft)}
+.tool-arrow{font-size:1.4rem;color:var(--green)}
+input[type=range]{width:100%;accent-color:var(--purple);height:6px;cursor:pointer}
+.range-label{display:flex;justify-content:space-between;font-size:.75rem;color:var(--ink-soft);margin-top:4px}
+.badge-inline{display:inline-block;font-size:.78rem;font-weight:800;padding:3px 10px;border-radius:100px;background:var(--green-soft);color:var(--green-deep)}
+
+/* ---------- KEY TAKEAWAYS ---------- */
+.takeaways{display:grid;gap:10px;margin-top:8px}
+.ta{display:flex;gap:12px;align-items:flex-start;background:var(--purple-tint);border:1px solid #e4dbf3;border-radius:12px;padding:12px 14px}
+.ta .n{flex:none;width:28px;height:28px;border-radius:8px;background:var(--purple);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.ta .t{font-size:.93rem}
+
+/* ---------- MISC ---------- */
+.pillset{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}
+.pill{font-size:.78rem;font-weight:700;padding:4px 11px;border-radius:100px;border:1px solid var(--line);background:#fff;color:var(--ink-soft)}
+.pill.p{background:var(--purple-soft);color:var(--purple-deep);border-color:#e0d5f2}
+.pill.g{background:var(--green-soft);color:var(--green-deep);border-color:#cceadf}
+.pill.b{background:var(--blue-soft);color:#215a72;border-color:#cfe9f5}
+.svg-wrap{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0;text-align:center}
+.svg-cap{font-size:.8rem;color:var(--ink-soft);margin-top:8px;font-style:italic}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:680px){
+  .hero h1{font-size:1.7rem}
+  .match-grid{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .section{padding:20px 16px 22px}
+  .sec-title{font-size:1.2rem}
+  .agent-row .k{width:80px}
+}
+.mono{font-variant-numeric:tabular-nums}
+.hl{background:linear-gradient(180deg,transparent 60%, #d9f0e7 60%);padding:0 2px;font-weight:700;color:var(--green-deep)}
+.hlp{background:linear-gradient(180deg,transparent 60%, #ece2fb 60%);padding:0 2px;font-weight:700;color:var(--purple-deep)}
+footer{background:var(--purple-deep);color:#fff;padding:26px 0 30px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer .fc{font-size:.86rem;opacity:.9}
+footer b{font-weight:800}
+footer .fnote{font-size:.76rem;opacity:.7;max-width:520px;margin-top:4px}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <div class="hero-inner wrap">
+    <span class="eyebrow">Parapharmaceuticals · Interactive Self-Study</span>
+    <h1>Head Lice — Therapy &amp; Preparations
+      <span class="sci">Pediculosis capitis · the pharmacist's treatment toolkit</span>
+    </h1>
+    <p class="lead">An interactive extension of your lecture — going deeper on the pediculicides, how they are prepared and applied, retreatment timing, resistance, and counselling. Work through the activities; nothing here is graded, everything here is practice.</p>
+    <div class="chips-row">
+      <span class="hero-chip"><span class="dot"></span> ~60 minutes</span>
+      <span class="hero-chip"><span class="dot"></span> Drag &amp; drop · matching · choose-from-list</span>
+      <span class="hero-chip"><span class="dot"></span> Advanced practice questions</span>
+      <span class="hero-chip"><span class="dot"></span> Diagrams &amp; interactive tools</span>
+    </div>
+    <div class="cred">
+      <span><b>Dr. Samar J. Melhem</b></span>
+      <span>Parapharmaceuticals · School of Pharmacy</span>
+      <span>University of Jordan</span>
+      <span>sa.melhem@ju.edu.jo · Office 225</span>
+    </div>
+  </div>
+</header>
+
+<!-- ================= NAV + PROGRESS ================= -->
+<div class="nav">
+  <div class="nav-inner">
+    <span class="nav-title">🦟 Head&nbsp;Lice&nbsp;Rx</span>
+    <nav class="nav-links" id="navLinks" aria-label="Section navigation">
+      <a href="#s-start" class="active">Start</a>
+      <a href="#s-recall">Recall</a>
+      <a href="#s-toolkit">Toolkit</a>
+      <a href="#s-mech">Mechanisms</a>
+      <a href="#s-prep">Preparations</a>
+      <a href="#s-tools">Tools &amp; Timing</a>
+      <a href="#s-resist">Resistance</a>
+      <a href="#s-market">Jordan Market</a>
+      <a href="#s-practice">Practice</a>
+      <a href="#s-wrap">Wrap-up</a>
+    </nav>
+  </div>
+  <div class="progress-shell"><div class="progress-bar" id="progBar"></div></div>
+</div>
+
+<main id="content">
+  <div class="wrap">
+<!-- ============ SECTION 0 · START ============ -->
+<section class="section" id="s-start">
+  <div class="sec-head">
+    <div class="sec-num">▶</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Orientation</div>
+      <h2 class="sec-title">How to use this module</h2>
+    </div>
+    <span class="time-pill">⏱ 2 min</span>
+  </div>
+  <p class="sec-intro">This is the <b>hands-on companion</b> to your head-lice lecture. The lecture gave you the whole picture — biology, diagnosis, the full management protocol. Here we go <span class="hlp">deeper into therapy and the preparations themselves</span>: how each pediculicide is made up, how it is applied, when to retreat, and how to reason through failure. Everything is interactive, and <b>nothing is graded</b>.</p>
+
+  <div class="two-col">
+    <div>
+      <h3 class="blocktitle">What you'll be able to do</h3>
+      <div class="takeaways">
+        <div class="ta"><div class="n">1</div><div class="t">Choose a pediculicide by <b>access (OTC/Rx)</b>, <b>ovicidal activity</b>, and <b>age limits</b>.</div></div>
+        <div class="ta"><div class="n">2</div><div class="t">Explain each agent's <b>mechanism</b> and turn it into correct <b>application &amp; preparation</b> advice.</div></div>
+        <div class="ta"><div class="n">3</div><div class="t">Time <b>retreatment</b> to the life cycle and troubleshoot <b>treatment failure vs resistance</b>.</div></div>
+        <div class="ta"><div class="n">4</div><div class="t">Read the <b>active ingredient</b> on Jordanian products and counsel safely.</div></div>
+      </div>
+    </div>
+    <div>
+      <h3 class="blocktitle">Types of activity</h3>
+      <div class="pillset">
+        <span class="pill g">🖐 Drag &amp; drop</span>
+        <span class="pill b">🔀 Choose-from-list</span>
+        <span class="pill p">🧩 Matching game</span>
+        <span class="pill">🔢 Calculators</span>
+        <span class="pill p">📝 Practice Qs</span>
+      </div>
+      <div class="callout note"><span class="ic">💡</span><b>Tip:</b> On desktop you can <b>drag</b> the cards. On a phone or if you prefer clicking, <b>tap a card to pick it up, then tap where it goes</b> — both work everywhere. The bar at the top fills as you complete activities.</div>
+      <div class="callout pearl"><span class="ic">🎯</span><b>No answer key is printed on the page.</b> Each activity checks your attempt and then explains the reasoning — so you have to think first, then learn from the feedback.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 1 · RECALL ============ -->
+<section class="section" id="s-recall">
+  <div class="sec-head">
+    <div class="sec-num">1</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Activate prior knowledge</div>
+      <h2 class="sec-title">Recall warm-up</h2>
+    </div>
+    <span class="time-pill">⏱ 4 min</span>
+  </div>
+  <p class="sec-intro">Two quick warm-ups to pull the essentials from your lecture into working memory before we build on them.</p>
+
+  <!-- A1: matching terms -->
+  <div class="activity" data-activity id="a-recall-match">
+    <div class="activity-head">
+      <span class="activity-badge match">Matching game</span>
+      <span class="activity-title">Core vocabulary</span>
+    </div>
+    <p class="activity-desc">Click a term on the left, then its meaning on the right. Correct pairs lock in green.</p>
+    <div class="match-grid" data-mgroup="recall_match">
+      <div class="match-col" data-side="left">
+        <h4>Term</h4>
+        <div class="mitem" data-id="nit" data-side="left" onclick="matchClick(this,'left','recall_match')"><span class="tag">A</span>Nit</div>
+        <div class="mitem" data-id="nymph" data-side="left" onclick="matchClick(this,'left','recall_match')"><span class="tag">B</span>Nymph</div>
+        <div class="mitem" data-id="ovicidal" data-side="left" onclick="matchClick(this,'left','recall_match')"><span class="tag">C</span>Ovicidal</div>
+        <div class="mitem" data-id="pediculicide" data-side="left" onclick="matchClick(this,'left','recall_match')"><span class="tag">D</span>Pediculicide</div>
+        <div class="mitem" data-id="instar" data-side="left" onclick="matchClick(this,'left','recall_match')"><span class="tag">E</span>Instar</div>
+      </div>
+      <div class="match-col" data-side="right">
+        <h4>Meaning</h4>
+        <div class="mitem" data-id="m_egg" data-side="right" onclick="matchClick(this,'right','recall_match')">Egg — or empty egg-case — cemented to the hair shaft</div>
+        <div class="mitem" data-id="m_immature" data-side="right" onclick="matchClick(this,'right','recall_match')">An immature louse that hatched but is not yet an adult</div>
+        <div class="mitem" data-id="m_killsegg" data-side="right" onclick="matchClick(this,'right','recall_match')">Able to kill the egg (not just the moving louse)</div>
+        <div class="mitem" data-id="m_killslice" data-side="right" onclick="matchClick(this,'right','recall_match')">A product whose job is to kill lice</div>
+        <div class="mitem" data-id="m_stage" data-side="right" onclick="matchClick(this,'right','recall_match')">A developmental stage between two moults</div>
+      </div>
+    </div>
+    <div class="feedback" id="fb_recall_match"></div>
+  </div>
+
+  <!-- A2: recall MCQ -->
+  <div class="activity" data-activity id="a-recall-mcq">
+    <div class="activity-head">
+      <span class="activity-badge quiz">Quick check</span>
+      <span class="activity-title">Confirming an infestation</span>
+    </div>
+    <div class="q" data-q="recall_mcq">
+      <p class="q-stem">A parent is sure their child &ldquo;has lice&rdquo; because the school saw <i>nits</i>. What single finding actually confirms an <b>active</b> infestation?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="recall_mcq" value="0"><span class="lab">Nits within 1 cm of the scalp</span></label>
+        <label class="opt"><input type="radio" name="recall_mcq" value="1"><span class="lab">A live, moving louse found on the scalp</span></label>
+        <label class="opt"><input type="radio" name="recall_mcq" value="2"><span class="lab">Itching at the back of the head</span></label>
+        <label class="opt"><input type="radio" name="recall_mcq" value="3"><span class="lab">White flecks that flick off the hair easily</span></label>
+      </div>
+      <div class="btn-row">
+        <button class="btn" onclick="checkMCQ('recall_mcq')">Check answer</button>
+      </div>
+      <div class="feedback" id="fb_recall_mcq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 2 · TOOLKIT ============ -->
+<section class="section" id="s-toolkit">
+  <div class="sec-head">
+    <div class="sec-num">2</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Therapy · the agents</div>
+      <h2 class="sec-title">The pediculicide toolkit</h2>
+    </div>
+    <span class="time-pill">⏱ 12 min</span>
+  </div>
+  <p class="sec-intro">Every card below is a real counselling decision. Read them the way you'd use them at the counter: <b>what is it, how is it prepared, how is it applied, what must I warn about?</b> Two ideas organise the whole toolkit — <span class="hlp">access</span> (OTC first-line vs prescription escalation) and <span class="hl">ovicidal activity</span> (does it kill the egg, or only the louse — which decides whether you must retreat).</p>
+
+  <h3 class="blocktitle">First-line — over the counter</h3>
+  <div class="agent-grid">
+    <div class="agent">
+      <div class="agent-top otc"><div class="agent-name">Permethrin 1%</div><div class="agent-sub">Synthetic pyrethroid · lotion/crème rinse</div><span class="agent-flag">OTC</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Neurotoxin — holds open Na⁺ channels in the louse nerve → paralysis &amp; death.</div></div>
+        <div class="agent-row"><div class="k">Preparation</div><div class="v">Wash with a <b>non-conditioning shampoo</b>, towel-dry to <i>damp</i>. Conditioners &amp; silicones coat the shaft and <b>cut the residual effect</b>.</div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v">To damp hair, leave <b>10 min</b>, rinse over a sink.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi part">Partly</span> leaves a residue to kill nymphs from the 20–30% of eggs it doesn't kill first time.</div></div>
+        <div class="agent-row"><div class="k">Retreat</div><div class="v"><b>≈ Day 9</b> (or days 0, 7, 13–15).</div></div>
+        <div class="agent-row"><div class="k">Note</div><div class="v">Most-studied, <b>least toxic</b> to humans; unlike pyrethrins, safe in plant-allergic patients.</div></div>
+      </div>
+    </div>
+    <div class="agent">
+      <div class="agent-top otc"><div class="agent-name">Pyrethrins + PBO</div><div class="agent-sub">Natural pyrethroids + piperonyl butoxide</div><span class="agent-flag">OTC</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Pyrethrins = same Na⁺-channel neurotoxin. <b>PBO has no killing action alone</b> — it blocks the louse's detox enzymes so the pyrethrin works better (a <i>synergist</i>).</div></div>
+        <div class="agent-row"><div class="k">Preparation</div><div class="v">Shampoo/mousse kit; shake to mix. Apply to <b>DRY</b> hair.</div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v">Leave <b>10 min</b> with eye protection, then lather &amp; rinse.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi no">No</span></div></div>
+        <div class="agent-row"><div class="k">Retreat</div><div class="v">Repeat in <b>7–10 days</b>.</div></div>
+        <div class="agent-row"><div class="k">Caution</div><div class="v">Derived from <b>chrysanthemum</b> — screen for chrysanthemum/ragweed (plant) allergy.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="blocktitle">Escalation — prescription</h3>
+  <div class="agent-grid">
+    <div class="agent">
+      <div class="agent-top rx"><div class="agent-name">Malathion 0.5%</div><div class="agent-sub">Organophosphate · Ovide® lotion</div><span class="agent-flag">Rx</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Inhibits <b>acetylcholinesterase</b> → nerve over-stimulation &amp; death. <b>Highly ovicidal.</b></div></div>
+        <div class="agent-row"><div class="k">Preparation</div><div class="v">US formula carries terpineol, dipentene &amp; pine-needle oil (own pediculicidal action, may delay resistance). <b>78% isopropyl alcohol → flammable.</b></div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v"><b>DRY</b> hair, leave <b>8–12 h</b>, let hair air-dry.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi yes">High</span> single application often enough.</div></div>
+        <div class="agent-row"><div class="k">Caution</div><div class="v"><b>No hair-dryer, flat/curling iron, flame or smoking</b> while wet. Not established &lt; 6 yr; <b>contraindicated &lt; 24 months</b>.</div></div>
+      </div>
+    </div>
+    <div class="agent">
+      <div class="agent-top rx"><div class="agent-name">Spinosad 0.9%</div><div class="agent-sub">Natroba® suspension</div><span class="agent-flag">Rx</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Disrupts louse neuronal activity; lingers to hit developing larvae. <b>Ovicidal AND pediculicidal.</b></div></div>
+        <div class="agent-row"><div class="k">Preparation</div><div class="v">Contains <b>benzyl alcohol</b> (→ not for &lt; 6 months).</div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v">To <b>DRY</b> hair, saturate scalp outward to ends (may need a whole bottle), rinse at <b>10 min</b>.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi yes">Yes</span> second dose at day 7 only if live lice.</div></div>
+        <div class="agent-row"><div class="k">Note</div><div class="v"><b>Beats permethrin:</b> ~84–87% cure vs ~43–45%. ≥ 6 months; safety &lt; 4 yr not established.</div></div>
+      </div>
+    </div>
+    <div class="agent">
+      <div class="agent-top rx"><div class="agent-name">Ivermectin 0.5%</div><div class="agent-sub">Sklice® lotion</div><span class="agent-flag">Rx</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Opens <b>chloride channels</b> → hyperpolarisation &amp; paralysis. Hatchlings from treated eggs <b>can't feed</b>, so they die.</div></div>
+        <div class="agent-row"><div class="k">Preparation</div><div class="v">Ready-to-use lotion.</div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v"><b>DRY</b> hair &amp; scalp, rinse at <b>10 min</b>.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi yes">Effectively</span> <b>single application</b> usually cures.</div></div>
+        <div class="agent-row"><div class="k">Note</div><div class="v">Well tolerated; ≥ 6 months. Louse-free ~74% at day 15 vs ~18% vehicle.</div></div>
+      </div>
+    </div>
+    <div class="agent">
+      <div class="agent-top rx"><div class="agent-name">Benzyl alcohol 5%</div><div class="agent-sub">Ulesfia® lotion</div><span class="agent-flag">Rx</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v"><b>Physical</b> — stops lice closing their respiratory <b>spiracles</b> so the lotion obstructs them → <b>asphyxiation</b>. Not neurotoxic.</div></div>
+        <div class="agent-row"><div class="k">Preparation</div><div class="v">Saturate <b>DRY</b> hair completely (same technique as pyrethrin).</div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v">Leave <b>10 min</b>, rinse; <b>repeat in 1 week</b>.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi no">No</span> — so retreatment is essential.</div></div>
+        <div class="agent-row"><div class="k">Caution</div><div class="v">&gt; 6 months only. Can cause pruritus, erythema, ocular irritation.</div></div>
+      </div>
+    </div>
+    <div class="agent">
+      <div class="agent-top rx"><div class="agent-name">Crotamiton 10%</div><div class="agent-sub">Eurax® — off-label for lice</div><span class="agent-flag">Rx</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Primarily a scabicide; mechanism against lice not well defined.</div></div>
+        <div class="agent-row"><div class="k">Apply</div><div class="v">To the scalp, leave <b>24 h</b> before rinsing (or 2 consecutive nightly applications).</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi no">Unknown</span></div></div>
+        <div class="agent-row"><div class="k">Caution</div><div class="v"><b>Off-label</b>, not FDA-approved for lice; safety in children &amp; pregnancy not established.</div></div>
+      </div>
+    </div>
+    <div class="agent">
+      <div class="agent-top oral"><div class="agent-name">Co-trimoxazole (SMX-TMP)</div><div class="agent-sub">Oral · reserved / off-label</div><span class="agent-flag">Oral</span></div>
+      <div class="agent-body">
+        <div class="agent-row"><div class="k">Mechanism</div><div class="v">Thought to kill the louse's symbiotic gut bacteria (or be directly toxic).</div></div>
+        <div class="agent-row"><div class="k">Dose</div><div class="v">~10 mg/kg/day in 2 divided doses × 10 days, <b>combined with permethrin 1%</b> for resistant cases.</div></div>
+        <div class="agent-row"><div class="k">Ovicidal</div><div class="v"><span class="ovi no">n/a</span> systemic agent.</div></div>
+        <div class="agent-row"><div class="k">Caution</div><div class="v"><b>Last resort.</b> Rare severe hypersensitivity incl. <b>Stevens–Johnson syndrome</b>; not FDA-approved for lice.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="callout pearl"><span class="ic">🔑</span><b>The one-line logic:</b> start OTC (permethrin or pyrethrins+PBO). If it truly fails despite correct use, <b>switch class</b> to a prescription agent — and <b>prefer an ovicidal one</b> (malathion, spinosad, ivermectin) so you're not fighting the eggs.</div>
+
+  <!-- A3: sort access -->
+  <div class="activity" data-activity id="a-sort-access" data-buckets="sort_access">
+    <div class="activity-head">
+      <span class="activity-badge drag">Drag &amp; drop</span>
+      <span class="activity-title">Sort by access: OTC vs Prescription</span>
+    </div>
+    <p class="activity-desc">Drag (or tap-then-tap) each agent into the correct column. Correct cards lock green when you check.</p>
+    <div class="chip-bank" id="bank_access">
+      <span class="bank-label">Agents — drag into a column</span>
+      <span class="chip" data-chip="permethrin" data-bank="bank_access">Permethrin 1%</span>
+      <span class="chip" data-chip="pyrethrins" data-bank="bank_access">Pyrethrins + PBO</span>
+      <span class="chip" data-chip="malathion" data-bank="bank_access">Malathion 0.5%</span>
+      <span class="chip" data-chip="benzyl" data-bank="bank_access">Benzyl alcohol 5%</span>
+      <span class="chip" data-chip="spinosad" data-bank="bank_access">Spinosad</span>
+      <span class="chip" data-chip="ivermectin" data-bank="bank_access">Ivermectin 0.5%</span>
+      <span class="chip" data-chip="crotamiton" data-bank="bank_access">Crotamiton 10%</span>
+    </div>
+    <div class="buckets">
+      <div class="dropzone z-otc" data-zone="otc"><h4><span class="zi">OTC</span> First-line · over the counter</h4><div class="zone-drop"></div><div class="zone-hint">What a patient can buy without a prescription.</div></div>
+      <div class="dropzone z-rx" data-zone="rx"><h4><span class="zi">Rx</span> Escalation · prescription</h4><div class="zone-drop"></div><div class="zone-hint">Reserved for failure, resistance, or specific cases.</div></div>
+    </div>
+    <div class="btn-row">
+      <button class="btn green" onclick="checkBuckets('sort_access','fb_sort_access')">Check</button>
+      <button class="btn ghost" onclick="resetPlacement('sort_access')" style="display:none">Reset</button>
+    </div>
+    <div class="feedback" id="fb_sort_access"></div>
+  </div>
+
+  <!-- A4: sort ovicidal -->
+  <div class="activity" data-activity id="a-sort-ovicidal" data-buckets="sort_ovicidal">
+    <div class="activity-head">
+      <span class="activity-badge drag">Drag &amp; drop</span>
+      <span class="activity-title">Sort by ovicidal activity</span>
+    </div>
+    <p class="activity-desc">Which agents reliably kill the <b>egg</b> (so a single course can be enough), and which do not (so <b>retreatment is essential</b>)? Sort them.</p>
+    <div class="chip-bank" id="bank_ovi">
+      <span class="bank-label">Agents</span>
+      <span class="chip" data-chip="malathion" data-bank="bank_ovi">Malathion</span>
+      <span class="chip" data-chip="spinosad" data-bank="bank_ovi">Spinosad</span>
+      <span class="chip" data-chip="ivermectin" data-bank="bank_ovi">Ivermectin</span>
+      <span class="chip" data-chip="permethrin" data-bank="bank_ovi">Permethrin</span>
+      <span class="chip" data-chip="pyrethrins" data-bank="bank_ovi">Pyrethrins + PBO</span>
+      <span class="chip" data-chip="benzyl" data-bank="bank_ovi">Benzyl alcohol</span>
+    </div>
+    <div class="buckets">
+      <div class="dropzone z-otc" data-zone="ovicidal"><h4><span class="zi">✓</span> Appreciably ovicidal</h4><div class="zone-drop"></div><div class="zone-hint">Kills eggs — a single application may cure.</div></div>
+      <div class="dropzone z-rx" data-zone="not"><h4><span class="zi">✕</span> Not (or only partly) ovicidal</h4><div class="zone-drop"></div><div class="zone-hint">Must retreat after eggs hatch.</div></div>
+    </div>
+    <div class="btn-row">
+      <button class="btn green" onclick="checkBuckets('sort_ovicidal','fb_sort_ovicidal')">Check</button>
+    </div>
+    <div class="feedback" id="fb_sort_ovicidal"></div>
+  </div>
+</section>
+
+<!-- ============ SECTION 3 · MECHANISMS ============ -->
+<section class="section" id="s-mech">
+  <div class="sec-head">
+    <div class="sec-num">3</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Why they work</div>
+      <h2 class="sec-title">Mechanisms — how each agent kills</h2>
+    </div>
+    <span class="time-pill">⏱ 7 min</span>
+  </div>
+  <p class="sec-intro">Preparation advice flows straight from mechanism. A <b>neurotoxin</b> needs contact time on the nerve; an <b>asphyxiant</b> needs total coverage to seal every breathing pore; an <b>ovicidal</b> agent can spare you a second course. Study the map, then prove it in the matching drill.</p>
+
+  <div class="svg-wrap">
+  <svg viewBox="0 0 720 330" width="100%" role="img" aria-label="Map of the six mechanisms by which pediculicides kill head lice">
+    <defs>
+      <linearGradient id="gpur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8464b4"/><stop offset="1" stop-color="#6a4c93"/></linearGradient>
+      <linearGradient id="ggre" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#43aa8b"/><stop offset="1" stop-color="#2a9d8f"/></linearGradient>
+      <linearGradient id="gblu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8ecae6"/><stop offset="1" stop-color="#4ea8de"/></linearGradient>
+    </defs>
+    <text x="360" y="22" text-anchor="middle" font-family="Segoe UI,sans-serif" font-size="15" font-weight="800" fill="#4b2e83">Six ways to kill a louse (or its egg)</text>
+    <!-- Tile 1 -->
+    <g>
+      <rect x="12" y="38" width="224" height="128" rx="14" fill="#f1faf6" stroke="#cceadf"/>
+      <rect x="24" y="50" width="46" height="46" rx="10" fill="url(#ggre)"/>
+      <rect x="36" y="58" width="8" height="30" rx="3" fill="#fff"/><rect x="50" y="58" width="8" height="30" rx="3" fill="#fff"/>
+      <text x="47" y="112" text-anchor="middle" font-size="10" font-weight="800" fill="#1b7a6e">Na⁺ ►►</text>
+      <text x="82" y="64" font-size="12.5" font-weight="800" fill="#1b7a6e" font-family="Segoe UI,sans-serif">Pyrethroids</text>
+      <text x="82" y="80" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif">permethrin · pyrethrins</text>
+      <text x="24" y="132" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif"><tspan x="24" dy="0">Hold Na⁺ channels OPEN →</tspan><tspan x="24" dy="13">nerve can't reset → paralysis.</tspan></text>
+    </g>
+    <!-- Tile 2 -->
+    <g>
+      <rect x="248" y="38" width="224" height="128" rx="14" fill="#f7f4fc" stroke="#e4dbf3"/>
+      <circle cx="285" cy="73" r="23" fill="url(#gpur)"/>
+      <path d="M276 73 h18 M285 64 v18" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+      <line x1="270" y1="58" x2="300" y2="88" stroke="#e05252" stroke-width="4" stroke-linecap="round"/>
+      <text x="318" y="64" font-size="12.5" font-weight="800" fill="#4b2e83" font-family="Segoe UI,sans-serif">Malathion</text>
+      <text x="318" y="80" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif">organophosphate</text>
+      <text x="260" y="132" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif"><tspan x="260" dy="0">Blocks acetylcholinesterase →</tspan><tspan x="260" dy="13">ACh floods → over-firing. Ovicidal.</tspan></text>
+    </g>
+    <!-- Tile 3 -->
+    <g>
+      <rect x="484" y="38" width="224" height="128" rx="14" fill="#f2fafd" stroke="#cfe9f5"/>
+      <circle cx="521" cy="73" r="23" fill="url(#gblu)"/>
+      <circle cx="521" cy="73" r="9" fill="#fff"/>
+      <line x1="507" y1="59" x2="535" y2="87" stroke="#e05252" stroke-width="4" stroke-linecap="round"/>
+      <text x="554" y="64" font-size="12.5" font-weight="800" fill="#215a72" font-family="Segoe UI,sans-serif">Occlusives</text>
+      <text x="554" y="80" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif">benzyl alcohol, oils</text>
+      <text x="496" y="132" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif"><tspan x="496" dy="0">Seal the breathing spiracles →</tspan><tspan x="496" dy="13">asphyxiation. Physical, not ovicidal.</tspan></text>
+    </g>
+    <!-- Tile 4 -->
+    <g>
+      <rect x="12" y="182" width="224" height="128" rx="14" fill="#f7f4fc" stroke="#e4dbf3"/>
+      <circle cx="49" cy="217" r="23" fill="url(#gpur)"/>
+      <path d="M39 217 q10 -14 20 0 q-10 14 -20 0" fill="#fff"/>
+      <path d="M60 205 l10 -6 M60 217 l12 0 M60 229 l10 6" stroke="#e9a23b" stroke-width="3" stroke-linecap="round"/>
+      <text x="82" y="208" font-size="12.5" font-weight="800" fill="#4b2e83" font-family="Segoe UI,sans-serif">Spinosad</text>
+      <text x="82" y="224" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif">Natroba®</text>
+      <text x="24" y="276" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif"><tspan x="24" dy="0">Over-excites neurons; lingers on</tspan><tspan x="24" dy="13">larvae. Kills lice AND eggs.</tspan></text>
+    </g>
+    <!-- Tile 5 -->
+    <g>
+      <rect x="248" y="182" width="224" height="128" rx="14" fill="#f2fafd" stroke="#cfe9f5"/>
+      <rect x="260" y="194" width="46" height="46" rx="10" fill="url(#gblu)"/>
+      <rect x="272" y="202" width="8" height="30" rx="3" fill="#fff"/><rect x="286" y="202" width="8" height="30" rx="3" fill="#fff"/>
+      <text x="283" y="256" text-anchor="middle" font-size="10" font-weight="800" fill="#215a72">Cl⁻ ►►</text>
+      <text x="318" y="208" font-size="12.5" font-weight="800" fill="#215a72" font-family="Segoe UI,sans-serif">Ivermectin</text>
+      <text x="318" y="224" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif">Sklice®</text>
+      <text x="260" y="276" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif"><tspan x="260" dy="0">Opens Cl⁻ channels → hyper-</tspan><tspan x="260" dy="13">polarised. Hatchlings can't feed.</tspan></text>
+    </g>
+    <!-- Tile 6 -->
+    <g>
+      <rect x="484" y="182" width="224" height="128" rx="14" fill="#fdf3e2" stroke="#f2ddb4"/>
+      <circle cx="521" cy="217" r="23" fill="#e9a23b"/>
+      <text x="521" y="223" text-anchor="middle" font-size="17" font-weight="800" fill="#fff">+</text>
+      <text x="554" y="208" font-size="12.5" font-weight="800" fill="#8a5a12" font-family="Segoe UI,sans-serif">PBO</text>
+      <text x="554" y="224" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif">synergist — no kill alone</text>
+      <text x="496" y="276" font-size="10.5" fill="#2b2440" font-family="Segoe UI,sans-serif"><tspan x="496" dy="0">Disables the louse's detox</tspan><tspan x="496" dy="13">enzymes → pyrethrin lasts longer.</tspan></text>
+    </g>
+  </svg>
+  <div class="svg-cap">Neurotoxins (green/purple/blue nerve targets) vs a physical asphyxiant (occlusives) vs a pure synergist (PBO). Ovicidal agents = malathion, spinosad, ivermectin.</div>
+  </div>
+
+  <!-- A5: match mechanism -->
+  <div class="activity" data-activity id="a-match-mech" data-group="match_mech">
+    <div class="activity-head">
+      <span class="activity-badge drag">Drag &amp; drop</span>
+      <span class="activity-title">Match agent → mechanism</span>
+    </div>
+    <p class="activity-desc">Drag each mechanism card into the row for the agent it belongs to (or tap a card, then tap a row).</p>
+    <div class="chip-bank" id="bank_mech">
+      <span class="bank-label">Mechanism cards</span>
+      <span class="chip" data-chip="c_na" data-bank="bank_mech">Forces Na⁺ channels open</span>
+      <span class="chip" data-chip="c_pbo" data-bank="bank_mech">Blocks the louse's detox enzymes (synergist)</span>
+      <span class="chip" data-chip="c_ache" data-bank="bank_mech">Inhibits acetylcholinesterase</span>
+      <span class="chip" data-chip="c_spir" data-bank="bank_mech">Seals spiracles → asphyxiation</span>
+      <span class="chip" data-chip="c_neuro" data-bank="bank_mech">Disrupts neurons; kills eggs too</span>
+      <span class="chip" data-chip="c_cl" data-bank="bank_mech">Opens Cl⁻ channels → hyperpolarisation</span>
+    </div>
+    <div class="slot-list">
+      <div class="slot-row"><div class="slot-prompt">Permethrin / pyrethrins</div><div class="slot" data-slot="s_perm"><span class="slot-empty-hint">drop here</span></div></div>
+      <div class="slot-row"><div class="slot-prompt">Piperonyl butoxide (PBO)</div><div class="slot" data-slot="s_pbo"><span class="slot-empty-hint">drop here</span></div></div>
+      <div class="slot-row"><div class="slot-prompt">Malathion</div><div class="slot" data-slot="s_mal"><span class="slot-empty-hint">drop here</span></div></div>
+      <div class="slot-row"><div class="slot-prompt">Benzyl alcohol / oils</div><div class="slot" data-slot="s_benz"><span class="slot-empty-hint">drop here</span></div></div>
+      <div class="slot-row"><div class="slot-prompt">Spinosad</div><div class="slot" data-slot="s_spin"><span class="slot-empty-hint">drop here</span></div></div>
+      <div class="slot-row"><div class="slot-prompt">Ivermectin</div><div class="slot" data-slot="s_iver"><span class="slot-empty-hint">drop here</span></div></div>
+    </div>
+    <div class="btn-row">
+      <button class="btn green" onclick="checkPlacement('match_mech','fb_match_mech')">Check</button>
+      <button class="btn ghost" onclick="resetPlacement('match_mech')">Reset</button>
+    </div>
+    <div class="feedback" id="fb_match_mech"></div>
+  </div>
+
+  <!-- A6: PBO mcq -->
+  <div class="activity" data-activity id="a-mech-mcq">
+    <div class="activity-head">
+      <span class="activity-badge quiz">Concept check</span>
+      <span class="activity-title">Why add piperonyl butoxide?</span>
+    </div>
+    <div class="q" data-q="mech_mcq">
+      <p class="q-stem">A student says &ldquo;PBO is the second pediculicide in the product.&rdquo; What is the <b>best correction</b>?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="mech_mcq" value="0"><span class="lab">Correct — PBO independently paralyses lice like pyrethrins do</span></label>
+        <label class="opt"><input type="radio" name="mech_mcq" value="1"><span class="lab">PBO has no pediculicidal action alone; it inhibits the louse's detoxifying enzymes so the pyrethrin is more effective</span></label>
+        <label class="opt"><input type="radio" name="mech_mcq" value="2"><span class="lab">PBO makes the product ovicidal</span></label>
+        <label class="opt"><input type="radio" name="mech_mcq" value="3"><span class="lab">PBO is added only to improve the smell and texture</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('mech_mcq')">Check answer</button></div>
+      <div class="feedback" id="fb_mech_mcq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 4 · PREPARATIONS ============ -->
+<section class="section" id="s-prep">
+  <div class="sec-head">
+    <div class="sec-num">4</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Preparations · getting it right</div>
+      <h2 class="sec-title">Application &amp; preparation mastery</h2>
+    </div>
+    <span class="time-pill">⏱ 9 min</span>
+  </div>
+  <p class="sec-intro">Most &ldquo;treatment failures&rdquo; are really <b>application failures</b>. The single biggest lever a pharmacist has is teaching the technique precisely: the <span class="hlp">hair state</span>, the <span class="hl">contact time</span>, the rinse, and the retreat. Here's the detail the lecture didn't have room for.</p>
+
+  <h3 class="blocktitle">Dry hair or damp hair? — a preparation cheat-sheet</h3>
+  <div class="two-col">
+    <div class="callout tip"><span class="ic">💧</span><b>Apply to DAMP hair (one agent):</b> <b>Permethrin</b> — shampoo with a <b>non-conditioning</b> shampoo, towel-dry until just damp, then apply. Water first, conditioner never.</div>
+    <div class="callout pearl"><span class="ic">🌵</span><b>Apply to DRY hair:</b> Pyrethrins+PBO, <b>Malathion</b>, <b>Benzyl alcohol</b>, <b>Spinosad</b>, <b>Ivermectin</b>. Saturate thoroughly — start behind the ears &amp; at the nape, then the whole scalp outward.</div>
+  </div>
+  <div class="callout clarify"><span class="ic">🚿</span><b>Rinse over a sink, not in the shower or bath</b> — you don't want the pediculicide running over the child's whole body. And <b>keep the eyes covered/closed</b> during application.</div>
+
+  <div class="reveal"><details><summary>Why permethrin hates conditioner (the preparation pearl)</summary><div class="rc">Permethrin's advantage is a <b>residue</b> that keeps killing nymphs as the 20–30% of surviving eggs hatch. Conditioners and the silicones in almost all 2-in-1 shampoos <b>coat the hair shaft</b>, block permethrin from binding, and wash that residual protection away — so hatchlings survive and the family is back in a week thinking it's &ldquo;resistance.&rdquo; Use a plain, non-conditioning shampoo, and don't condition for ~2 weeks.</div></details></div>
+  <div class="reveal"><details><summary>Why malathion needs a fire-safety talk</summary><div class="rc">The US formulation is <b>78% isopropyl alcohol</b> and highly <b>flammable</b>. It stays on for <b>8–12 hours</b>, so there's a long window where an ignition source is dangerous: <b>no hair dryers, curling/flat irons, open flames, or smoking</b> near the child while the hair is wet. Let the hair <b>air-dry</b>. On the upside, its high ovicidal activity means <b>one application is usually enough</b>.</div></details></div>
+
+  <!-- A7: sequence permethrin -->
+  <div class="activity" data-activity id="a-seq-perm">
+    <div class="activity-head">
+      <span class="activity-badge tool">Put in order</span>
+      <span class="activity-title">Sequence: a correct permethrin course</span>
+    </div>
+    <p class="activity-desc">Use the ▲▼ buttons to put these steps in the right order, then check.</p>
+    <div class="seq" data-seq="seq_permethrin">
+      <div class="seq-item" data-id="s4"><span class="grip">1</span><span class="txt">Leave the lotion on for 10 minutes (use a timer).</span><span class="seq-btns"><button onclick="seqMove(this,-1)" aria-label="up">▲</button><button onclick="seqMove(this,1)" aria-label="down">▼</button></span></div>
+      <div class="seq-item" data-id="s1"><span class="grip">2</span><span class="txt">Wash the hair with a <b>non-conditioning</b> shampoo and rinse with water.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="s5"><span class="grip">3</span><span class="txt">Rinse over a sink with warm water; comb out nits with a fine-tooth comb.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="s2"><span class="grip">4</span><span class="txt">Towel-dry the hair until just <b>damp</b>.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="s6"><span class="grip">5</span><span class="txt">Recheck the scalp; retreat around <b>day 9</b> if live lice are seen.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="s3"><span class="grip">6</span><span class="txt">Apply permethrin starting <b>behind the ears &amp; at the nape</b>, then over all the hair &amp; scalp.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+    </div>
+    <div class="btn-row"><button class="btn green" onclick="checkSequence('seq_permethrin')">Check order</button></div>
+    <div class="feedback" id="fb_seq_permethrin"></div>
+  </div>
+
+  <!-- A8: cloze counselling -->
+  <div class="activity" data-activity id="a-cloze-counsel" data-cloze="cloze_counsel">
+    <div class="activity-head">
+      <span class="activity-badge pick">Choose from list</span>
+      <span class="activity-title">Counselling script: dispensing Ovide® (malathion 0.5%)</span>
+    </div>
+    <p class="activity-desc">A parent collects malathion for their 9-year-old. Complete your counselling by choosing the right word in each blank.</p>
+    <p class="cloze">
+      &ldquo;Apply the lotion to
+      <select data-sel="c1"><option value="">— choose —</option><option value="dry">DRY</option><option value="damp">DAMP</option></select>
+      hair and leave it on for
+      <select data-sel="c2"><option value="">— choose —</option><option value="t10">10 minutes</option><option value="t812">8–12 hours</option><option value="t24">24 hours</option></select>.
+      Because this product is
+      <select data-sel="c3"><option value="">— choose —</option><option value="flam">highly flammable</option><option value="non">non-flammable</option></select>,
+      keep well away from
+      <select data-sel="c4"><option value="">— choose —</option><option value="heat">hair dryers &amp; open flames</option><option value="sun">sunlight</option><option value="water">tap water</option></select>
+      while the hair is wet, and let the hair
+      <select data-sel="c5"><option value="">— choose —</option><option value="air">air-dry naturally</option><option value="blow">blow-dry on warm</option></select>.
+      One more thing: this product is
+      <select data-sel="c6"><option value="">— choose —</option><option value="ci24">contraindicated under 24 months</option><option value="birth">safe from birth</option></select>.&rdquo;
+    </p>
+    <div class="btn-row"><button class="btn" onclick="checkSelects('cloze_counsel')">Check script</button></div>
+    <div class="feedback" id="fb_cloze_counsel"></div>
+  </div>
+
+  <!-- A9: spot the error -->
+  <div class="activity" data-activity id="a-err-mcq">
+    <div class="activity-head">
+      <span class="activity-badge quiz">Spot the error</span>
+      <span class="activity-title">What undermines a permethrin course?</span>
+    </div>
+    <div class="q" data-q="err_mcq">
+      <p class="q-stem">A caregiver describes their plan for <b>permethrin 1%</b>. Which single step would <b>most undermine</b> the treatment?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="err_mcq" value="0"><span class="lab">Rinsing over the sink rather than in the shower</span></label>
+        <label class="opt"><input type="radio" name="err_mcq" value="1"><span class="lab">Washing first with a conditioning 2-in-1 shampoo</span></label>
+        <label class="opt"><input type="radio" name="err_mcq" value="2"><span class="lab">Leaving the lotion on for the full 10 minutes</span></label>
+        <label class="opt"><input type="radio" name="err_mcq" value="3"><span class="lab">Retreating around day 9</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('err_mcq')">Check answer</button></div>
+      <div class="feedback" id="fb_err_mcq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 5 · TOOLS & TIMING ============ -->
+<section class="section" id="s-tools">
+  <div class="sec-head">
+    <div class="sec-num">5</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Interactive tools</div>
+      <h2 class="sec-title">Timing tools — the life cycle decides everything</h2>
+    </div>
+    <span class="time-pill">⏱ 6 min</span>
+  </div>
+  <p class="sec-intro">Two numbers run the whole treatment: <b>how far a nit sits from the scalp</b> (how old is this?) and <b>when eggs hatch</b> (when do I retreat?). Play with both.</p>
+
+  <h3 class="blocktitle">Why we retreat around day 9</h3>
+  <div class="svg-wrap">
+  <svg viewBox="0 0 720 210" width="100%" role="img" aria-label="Treatment timeline showing dose on day 0, eggs hatching days 7 to 9, and retreatment on day 9">
+    <defs><linearGradient id="hatch" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e5f5f0"/><stop offset="1" stop-color="#cceadf"/></linearGradient></defs>
+    <!-- hatch band -->
+    <rect x="320" y="70" width="80" height="86" fill="url(#hatch)" stroke="#43aa8b" stroke-dasharray="4 3" rx="6"/>
+    <text x="360" y="60" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1b7a6e" font-family="Segoe UI,sans-serif">eggs hatch</text>
+    <text x="360" y="49" text-anchor="middle" font-size="9.5" fill="#2b2440" font-family="Segoe UI,sans-serif">(surviving 20–30%)</text>
+    <!-- baseline -->
+    <line x1="40" y1="156" x2="690" y2="156" stroke="#8464b4" stroke-width="2.5"/>
+    <!-- ticks -->
+    <g font-family="Segoe UI,sans-serif" font-size="10" fill="#5b5470" text-anchor="middle">
+      <line x1="40" y1="150" x2="40" y2="162" stroke="#8464b4" stroke-width="2"/><text x="40" y="178">0</text>
+      <line x1="160" y1="152" x2="160" y2="160" stroke="#c9bce4" stroke-width="1.5"/><text x="160" y="178">3</text>
+      <line x1="320" y1="152" x2="320" y2="160" stroke="#c9bce4" stroke-width="1.5"/><text x="320" y="178">7</text>
+      <line x1="400" y1="150" x2="400" y2="162" stroke="#8464b4" stroke-width="2"/><text x="400" y="178">9</text>
+      <line x1="560" y1="152" x2="560" y2="160" stroke="#c9bce4" stroke-width="1.5"/><text x="560" y="178">13</text>
+      <line x1="640" y1="152" x2="640" y2="160" stroke="#c9bce4" stroke-width="1.5"/><text x="640" y="178">15</text>
+      <text x="670" y="178">days</text>
+    </g>
+    <!-- dose 1 -->
+    <g>
+      <circle cx="40" cy="156" r="9" fill="#6a4c93"/><text x="40" y="160" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">1</text>
+      <rect x="8" y="104" width="120" height="34" rx="8" fill="#efe9f7" stroke="#e4dbf3"/>
+      <text x="68" y="118" text-anchor="middle" font-size="10.5" font-weight="800" fill="#4b2e83" font-family="Segoe UI,sans-serif">Day 0 · Treat</text>
+      <text x="68" y="131" text-anchor="middle" font-size="9" fill="#2b2440" font-family="Segoe UI,sans-serif">kills lice, misses some eggs</text>
+    </g>
+    <!-- retreat -->
+    <g>
+      <circle cx="400" cy="156" r="9" fill="#2a9d8f"/><text x="400" y="160" text-anchor="middle" font-size="10" font-weight="800" fill="#fff">2</text>
+      <rect x="404" y="104" width="150" height="34" rx="8" fill="#e5f5f0" stroke="#cceadf"/>
+      <text x="479" y="118" text-anchor="middle" font-size="10.5" font-weight="800" fill="#1b7a6e" font-family="Segoe UI,sans-serif">Day 9 · Retreat (optimal)</text>
+      <text x="479" y="131" text-anchor="middle" font-size="9" fill="#2b2440" font-family="Segoe UI,sans-serif">after all hatch, before new eggs</text>
+    </g>
+    <text x="360" y="200" text-anchor="middle" font-size="10.5" fill="#5b5470" font-family="Segoe UI,sans-serif">Alternative for non-ovicidal agents: treat on days <tspan font-weight="800" fill="#4b2e83">0 · 7 · 13–15</tspan> (covers the longest possible life cycle).</text>
+  </svg>
+  <div class="svg-cap">No OTC pediculicide is fully ovicidal, so a second hit is timed to catch the newly-hatched nymphs <b>before</b> they mature (~day 9–10) and lay a new generation of eggs.</div>
+  </div>
+
+  <!-- A11: day 9 mcq -->
+  <div class="activity" data-activity id="a-day9-mcq">
+    <div class="activity-head"><span class="activity-badge quiz">Reasoning</span><span class="activity-title">The logic of retreatment</span></div>
+    <div class="q" data-q="day9_mcq">
+      <p class="q-stem">Why is a second application timed to about <b>day 9</b> for a non-ovicidal pediculicide?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="day9_mcq" value="0"><span class="lab">To give the scalp time to heal between doses</span></label>
+        <label class="opt"><input type="radio" name="day9_mcq" value="1"><span class="lab">To kill nymphs that hatched from surviving eggs — after all eggs have hatched, but before those nymphs mature and lay new eggs</span></label>
+        <label class="opt"><input type="radio" name="day9_mcq" value="2"><span class="lab">Because the drug needs 9 days to be absorbed</span></label>
+        <label class="opt"><input type="radio" name="day9_mcq" value="3"><span class="lab">To let any resistance fade before retreating</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('day9_mcq')">Check answer</button></div>
+      <div class="feedback" id="fb_day9_mcq"></div>
+    </div>
+  </div>
+
+  <h3 class="blocktitle">Tool · &ldquo;How old is this infestation?&rdquo;</h3>
+  <p class="sec-intro" style="margin-bottom:10px">Eggs are cemented within <b>3–4 mm</b> of the scalp (they need body warmth). Hair grows about <b>10 mm per month</b>, so the distance of a nit from the scalp is a clock. Slide to a nit's distance and read the estimate.</p>
+  <div class="tool-box">
+    <div class="tool-readout">
+      <div><div class="tool-num" id="nitMM">6.0</div><small>mm from scalp</small></div>
+      <div class="tool-arrow">→</div>
+      <div><div class="tool-num" id="nitWeeks">2.6</div><small>weeks since laid (≈)</small></div>
+    </div>
+    <input type="range" min="0.5" max="30" step="0.5" value="6" oninput="nitTool(this.value)" aria-label="Distance of nit from scalp in millimetres">
+    <div class="range-label"><span>0.5 mm (at scalp)</span><span>15 mm</span><span>30 mm</span></div>
+    <p id="nitVerdict" style="text-align:center;font-weight:700;margin:12px 0 0;font-size:.95rem;color:var(--amber)">~2–4 weeks of growth → older infestation; many of these may be empty casings.</p>
+  </div>
+  <div class="callout note"><span class="ic">🧭</span><b>Counselling use:</b> nits found <b>far</b> from the scalp are usually <b>old, hatched casings</b> — not proof of active infestation. Confirm activity with a <b>live louse</b> (wet combing) before treating again.</div>
+
+  <!-- A10: calc mcq -->
+  <div class="activity" data-activity id="a-calc-mcq">
+    <div class="activity-head"><span class="activity-badge quiz">Calculation</span><span class="activity-title">Read the clock</span></div>
+    <div class="q" data-q="calc_mcq">
+      <span class="q-tag calc">Calculate</span>
+      <p class="q-stem">You find a nit about <b>12 mm</b> from the scalp. Using ~10 mm hair growth per month, roughly how long ago was it laid — and what does that imply?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="calc_mcq" value="0"><span class="lab">~3 days ago — fresh and viable</span></label>
+        <label class="opt"><input type="radio" name="calc_mcq" value="1"><span class="lab">~1 week ago — probably about to hatch</span></label>
+        <label class="opt"><input type="radio" name="calc_mcq" value="2"><span class="lab">~5 weeks ago — an old, almost certainly hatched casing</span></label>
+        <label class="opt"><input type="radio" name="calc_mcq" value="3"><span class="lab">~5 months ago — impossible on scalp hair</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('calc_mcq')">Check answer</button></div>
+      <div class="feedback" id="fb_calc_mcq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 6 · RESISTANCE ============ -->
+<section class="section" id="s-resist">
+  <div class="sec-head">
+    <div class="sec-num">6</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Troubleshooting</div>
+      <h2 class="sec-title">Failure, resistance &amp; the home</h2>
+    </div>
+    <span class="time-pill">⏱ 6 min</span>
+  </div>
+  <p class="sec-intro">When a parent says &ldquo;it didn't work,&rdquo; resist the urge to blame the drug. <b>Improper application is the commonest cause.</b> Work through the causes <span class="hlp">in order</span> — only the last one is true resistance.</p>
+
+  <!-- A12: sequence failure -->
+  <div class="activity" data-activity id="a-seq-fail">
+    <div class="activity-head"><span class="activity-badge tool">Put in order</span><span class="activity-title">Evaluate treatment failure — most→least common / first→last to check</span></div>
+    <p class="activity-desc">Order these from the <b>first thing to check</b> (and commonest cause) down to the <b>last</b> conclusion you should reach.</p>
+    <div class="seq" data-seq="seq_failure">
+      <div class="seq-item" data-id="f3"><span class="grip">1</span><span class="txt"><b>Reinfestation</b> from an untreated household contact.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="f1"><span class="grip">2</span><span class="txt"><b>Application error</b> — too little product, wrong hair state, or rinsed too soon.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="f4"><span class="grip">3</span><span class="txt"><b>True product resistance</b> — conclude only after the others are excluded.</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+      <div class="seq-item" data-id="f2"><span class="grip">4</span><span class="txt"><b>Missed or mistimed retreatment</b> (e.g. no day-9 dose).</span><span class="seq-btns"><button onclick="seqMove(this,-1)">▲</button><button onclick="seqMove(this,1)">▼</button></span></div>
+    </div>
+    <div class="btn-row"><button class="btn green" onclick="checkSequence('seq_failure')">Check order</button></div>
+    <div class="feedback" id="fb_seq_failure"></div>
+  </div>
+
+  <!-- A13: resistance mcq -->
+  <div class="activity" data-activity id="a-resist-mcq">
+    <div class="activity-head"><span class="activity-badge quiz">Clinical decision</span><span class="activity-title">Genuine resistance — now what?</span></div>
+    <div class="q" data-q="resist_mcq">
+      <div class="q-vignette">A mother used OTC <b>permethrin 1%</b> exactly as directed — non-conditioning shampoo, 10 minutes, rinsed over the sink — and <b>retreated on day 9</b>. She treated the whole household at the same time and decontaminated 48-hour items. Two weeks on, you still find <b>live, moving lice</b>.</div>
+      <p class="q-stem">Technique, timing and contacts are all accounted for. What is the best next step?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="resist_mcq" value="0"><span class="lab">Repeat the same permethrin a third time with more product</span></label>
+        <label class="opt"><input type="radio" name="resist_mcq" value="1"><span class="lab">Switch to a different class — e.g. malathion, spinosad, or ivermectin, preferring an ovicidal agent</span></label>
+        <label class="opt"><input type="radio" name="resist_mcq" value="2"><span class="lab">Start oral co-trimoxazole as first escalation</span></label>
+        <label class="opt"><input type="radio" name="resist_mcq" value="3"><span class="lab">Advise shaving the child's head</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('resist_mcq')">Check answer</button></div>
+      <div class="feedback" id="fb_resist_mcq"></div>
+    </div>
+  </div>
+
+  <h3 class="blocktitle">Preparing the home — proportionately</h3>
+  <div class="callout tip"><span class="ic">🕐</span><b>The 48-hour rule:</b> lice die within 1–2 days off the scalp, so decontaminate only what touched the head in the <b>last 48 hours</b>. No fumigating the house.</div>
+  <div class="two-col">
+    <div class="callout note"><span class="ic">🔥</span><b>Heat:</b> wash bedding/clothing/towels at <b>≥ 54 °C (130 °F)</b> and hot-tumble-dry ≥ 10 min. Non-washables: hot dryer 20–30 min. Soak combs/brushes in hot water ≥ 54 °C for 10 min.</div>
+    <div class="callout note"><span class="ic">❄️</span><b>Seal / freeze:</b> bag non-washable items (helmets, headphones, accessories); freeze overnight or keep sealed <b>2 weeks</b>. Vacuum furniture, carpets and car seats to lift shed hairs.</div>
+  </div>
+  <div class="callout warn"><span class="ic">⛔</span><b>Never advise — and actively warn against:</b> petrol/kerosene to &ldquo;kill&rdquo; lice (burns, poisoning); veterinary anti-parasite products on people; hot hair-dryers to kill lice (make live lice airborne — and dangerous over flammable malathion); battery &ldquo;zapper&rdquo; combs in anyone with a <b>seizure disorder or pacemaker</b>.</div>
+</section>
+
+<!-- ============ SECTION 7 · JORDAN MARKET ============ -->
+<section class="section" id="s-market">
+  <div class="sec-head">
+    <div class="sec-num">7</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">At the Jordanian counter</div>
+      <h2 class="sec-title">Local products — read the active</h2>
+    </div>
+    <span class="time-pill">⏱ 4 min</span>
+  </div>
+  <p class="sec-intro">Brand names hide the pharmacology. Your job is to <b>identify the active and its strength</b>, then apply the mechanism and cautions you already know. Here's what's on the Jordanian shelf.</p>
+
+  <div class="tbl-scroll">
+    <table class="data">
+      <thead><tr><th>Product</th><th>Active ingredient(s)</th><th>Pack</th><th>Public price* (JOD, incl. tax)</th></tr></thead>
+      <tbody>
+        <tr><td><b>Para Plus</b> spray</td><td>Malathion + pyrethrins + piperonyl butoxide <span class="badge-inline">combination</span></td><td>125 ml</td><td>3.99</td></tr>
+        <tr><td><b>Prescab</b> 5% cream</td><td>Permethrin 5% (scabies strength)</td><td>60 g</td><td>3.42</td></tr>
+        <tr><td><b>Prescab</b> cream 2%</td><td>Permethrin 2%</td><td>60 g</td><td>2.49</td></tr>
+        <tr><td><b>Eurax</b> cream</td><td>Crotamiton 10%</td><td>20 g</td><td>1.04</td></tr>
+        <tr><td><b>Eurax</b> lotion</td><td>Crotamiton 10%</td><td>50 ml</td><td>3.19</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout clarify"><span class="ic">🔎</span><b>Watch the strength.</b> Permethrin's classic head-lice strength is <b>1%</b>; Prescab is marketed at scabies strengths (5%/2%). Para Plus is a <b>three-in-one</b> — leave ~10 min, comb out, repeat if needed. Eurax (crotamiton) is really a scabies product, used <b>off-label</b> for lice. *Prices are indicative and change.</div>
+
+  <!-- A15: market match -->
+  <div class="activity" data-activity id="a-market-match">
+    <div class="activity-head"><span class="activity-badge match">Matching game</span><span class="activity-title">Brand → active ingredient</span></div>
+    <p class="activity-desc">Match each Jordanian brand to what's actually inside it.</p>
+    <div class="match-grid" data-mgroup="market_match">
+      <div class="match-col" data-side="left">
+        <h4>Brand</h4>
+        <div class="mitem" data-id="paraplus" data-side="left" onclick="matchClick(this,'left','market_match')"><span class="tag">1</span>Para Plus spray</div>
+        <div class="mitem" data-id="prescab" data-side="left" onclick="matchClick(this,'left','market_match')"><span class="tag">2</span>Prescab cream</div>
+        <div class="mitem" data-id="eurax" data-side="left" onclick="matchClick(this,'left','market_match')"><span class="tag">3</span>Eurax</div>
+      </div>
+      <div class="match-col" data-side="right">
+        <h4>Active(s)</h4>
+        <div class="mitem" data-id="a_crot" data-side="right" onclick="matchClick(this,'right','market_match')">Crotamiton 10% (a scabies agent, off-label)</div>
+        <div class="mitem" data-id="a_combo" data-side="right" onclick="matchClick(this,'right','market_match')">Malathion + pyrethrins + PBO (combination)</div>
+        <div class="mitem" data-id="a_perm" data-side="right" onclick="matchClick(this,'right','market_match')">Permethrin (a synthetic pyrethroid)</div>
+      </div>
+    </div>
+    <div class="feedback" id="fb_market_match"></div>
+  </div>
+
+  <!-- A14: market cloze -->
+  <div class="activity" data-activity id="a-market-cloze" data-cloze="cloze_market">
+    <div class="activity-head"><span class="activity-badge pick">Choose from list</span><span class="activity-title">Counsel from the label</span></div>
+    <p class="activity-desc">Complete the counselling by choosing the right option.</p>
+    <p class="cloze">
+      &ldquo;<b>Para Plus</b> combines
+      <select data-sel="k1"><option value="">— choose —</option><option value="combo">malathion, pyrethrins &amp; PBO</option><option value="permonly">permethrin only</option><option value="crot">crotamiton</option></select>;
+      because it contains a pyrethrin, first screen for
+      <select data-sel="k2"><option value="">— choose —</option><option value="plant">chrysanthemum / plant allergy</option><option value="pen">penicillin allergy</option></select>.
+      <b>Prescab</b> is
+      <select data-sel="k3"><option value="">— choose —</option><option value="perm">permethrin</option><option value="mal">malathion</option><option value="benz">benzyl alcohol</option></select>,
+      the
+      <select data-sel="k4"><option value="">— choose —</option><option value="least">least toxic</option><option value="most">most toxic</option></select>
+      first-line agent — but check its <b>strength</b>. <b>Eurax</b> is
+      <select data-sel="k5"><option value="">— choose —</option><option value="crot">crotamiton</option><option value="iver">ivermectin</option></select>,
+      mainly a
+      <select data-sel="k6"><option value="">— choose —</option><option value="scab">scabies</option><option value="fung">antifungal</option></select>
+      product used
+      <select data-sel="k7"><option value="">— choose —</option><option value="off">off-label</option><option value="fda">FDA-approved</option></select>
+      for lice.&rdquo;
+    </p>
+    <div class="btn-row"><button class="btn" onclick="checkSelects('cloze_market')">Check</button></div>
+    <div class="feedback" id="fb_cloze_market"></div>
+  </div>
+</section>
+
+<!-- ============ SECTION 8 · PRACTICE ============ -->
+<section class="section" id="s-practice">
+  <div class="sec-head">
+    <div class="sec-num">8</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Consolidate · exam-level</div>
+      <h2 class="sec-title">Advanced practice questions</h2>
+    </div>
+    <span class="time-pill">⏱ 8 min</span>
+  </div>
+  <p class="sec-intro">Eight higher-order items — clinical vignettes, select-all-that-apply, and reasoning. Commit to an answer, then check to see the worked rationale. <b>No answer key is shown until you attempt each one.</b></p>
+
+  <!-- PQ1 -->
+  <div class="activity" data-activity id="a-pq1">
+    <div class="q" data-q="pq1">
+      <span class="q-tag">Case · age-based selection</span>
+      <div class="q-vignette"><b>Q1.</b> A <b>5-month-old</b> infant has a confirmed active infestation (a live louse was seen). The mother asks for &ldquo;the strongest treatment.&rdquo;</div>
+      <p class="q-stem">Which is the most appropriate choice?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pq1" value="0"><span class="lab">Malathion 0.5% — it's fast and ovicidal</span></label>
+        <label class="opt"><input type="radio" name="pq1" value="1"><span class="lab">Spinosad — superior cure rates</span></label>
+        <label class="opt"><input type="radio" name="pq1" value="2"><span class="lab">Permethrin 1%, supported by careful wet combing</span></label>
+        <label class="opt"><input type="radio" name="pq1" value="3"><span class="lab">Oral co-trimoxazole</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('pq1')">Check answer</button></div>
+      <div class="feedback" id="fb_pq1"></div>
+    </div>
+  </div>
+
+  <!-- PQ2 -->
+  <div class="activity" data-activity id="a-pq2">
+    <div class="q" data-q="pq2">
+      <span class="q-tag">Case · safety-critical counselling</span>
+      <div class="q-vignette"><b>Q2.</b> A 9-year-old is prescribed <b>malathion 0.5% (Ovide®)</b> for resistant lice.</div>
+      <p class="q-stem">Which counselling point is <b>most critical to prevent serious harm</b>?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pq2" value="0"><span class="lab">Apply to damp hair and leave on for 10 minutes</span></label>
+        <label class="opt"><input type="radio" name="pq2" value="1"><span class="lab">Keep away from hair dryers, flat irons, flames and smoking while the hair is wet; let it air-dry</span></label>
+        <label class="opt"><input type="radio" name="pq2" value="2"><span class="lab">Rinse in the shower so it covers the whole body</span></label>
+        <label class="opt"><input type="radio" name="pq2" value="3"><span class="lab">Apply a conditioner first to help it spread</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('pq2')">Check answer</button></div>
+      <div class="feedback" id="fb_pq2"></div>
+    </div>
+  </div>
+
+  <!-- PQ3 -->
+  <div class="activity" data-activity id="a-pq3">
+    <div class="q" data-q="pq3">
+      <span class="q-tag sata">Select ALL that apply</span>
+      <p class="q-stem"><b>Q3.</b> Select <b>every</b> agent with appreciable <b>ovicidal</b> activity (so that a single course may be curative):</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="pq3" value="0"><span class="lab">Permethrin 1%</span></label>
+        <label class="opt"><input type="checkbox" name="pq3" value="1"><span class="lab">Malathion 0.5%</span></label>
+        <label class="opt"><input type="checkbox" name="pq3" value="2"><span class="lab">Pyrethrins + PBO</span></label>
+        <label class="opt"><input type="checkbox" name="pq3" value="3"><span class="lab">Spinosad</span></label>
+        <label class="opt"><input type="checkbox" name="pq3" value="4"><span class="lab">Benzyl alcohol 5%</span></label>
+        <label class="opt"><input type="checkbox" name="pq3" value="5"><span class="lab">Ivermectin 0.5%</span></label>
+      </div>
+      <div class="btn-row"><button class="btn green" onclick="checkSATA('pq3')">Check selection</button></div>
+      <div class="feedback" id="fb_pq3"></div>
+    </div>
+  </div>
+
+  <!-- PQ4 -->
+  <div class="activity" data-activity id="a-pq4">
+    <div class="q" data-q="pq4">
+      <span class="q-tag">Higher-order · mechanism</span>
+      <p class="q-stem"><b>Q4.</b> A <b>single</b> application of <b>ivermectin 0.5%</b> often cures, even though treated eggs may still hatch. Why?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pq4" value="0"><span class="lab">It permanently sterilises the adult female louse</span></label>
+        <label class="opt"><input type="radio" name="pq4" value="1"><span class="lab">Nymphs hatching from treated eggs are paralysed and cannot feed, so they die</span></label>
+        <label class="opt"><input type="radio" name="pq4" value="2"><span class="lab">It coats the hair and asphyxiates every egg</span></label>
+        <label class="opt"><input type="radio" name="pq4" value="3"><span class="lab">It is absorbed systemically and reaches lice through the child's blood</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('pq4')">Check answer</button></div>
+      <div class="feedback" id="fb_pq4"></div>
+    </div>
+  </div>
+
+  <!-- PQ5 -->
+  <div class="activity" data-activity id="a-pq5">
+    <div class="q" data-q="pq5">
+      <span class="q-tag calc">Interpretation · the nit clock</span>
+      <div class="q-vignette"><b>Q5.</b> A child treated three weeks ago returns. On wet combing you find nits sitting only <b>~2 mm</b> from the scalp <b>and</b> one live, moving louse.</div>
+      <p class="q-stem">What does the 2 mm finding tell you, and what's the implication?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pq5" value="0"><span class="lab">They're old casings from the previous infestation — no action needed</span></label>
+        <label class="opt"><input type="radio" name="pq5" value="1"><span class="lab">Nits only 2 mm out were laid within days — with a live louse this is an active, ongoing infestation that needs retreatment/escalation</span></label>
+        <label class="opt"><input type="radio" name="pq5" value="2"><span class="lab">Distance from the scalp has no relationship to timing</span></label>
+        <label class="opt"><input type="radio" name="pq5" value="3"><span class="lab">The child must have a disease transmitted by the lice</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('pq5')">Check answer</button></div>
+      <div class="feedback" id="fb_pq5"></div>
+    </div>
+  </div>
+
+  <!-- PQ6 -->
+  <div class="activity" data-activity id="a-pq6">
+    <div class="q" data-q="pq6">
+      <span class="q-tag sata">Select ALL that apply</span>
+      <p class="q-stem"><b>Q6.</b> A parent lists what they're considering at home. Select <b>every</b> practice you should <b>actively warn against</b>:</p>
+      <div class="opts">
+        <label class="opt"><input type="checkbox" name="pq6" value="0"><span class="lab">Rubbing petrol/kerosene into the scalp</span></label>
+        <label class="opt"><input type="checkbox" name="pq6" value="1"><span class="lab">Wet combing with conditioner</span></label>
+        <label class="opt"><input type="checkbox" name="pq6" value="2"><span class="lab">Using a veterinary anti-parasite product</span></label>
+        <label class="opt"><input type="checkbox" name="pq6" value="3"><span class="lab">Blasting the hair with a hot hair-dryer to &ldquo;kill&rdquo; the lice</span></label>
+        <label class="opt"><input type="checkbox" name="pq6" value="4"><span class="lab">Washing 48-hour bedding at ≥ 54 °C</span></label>
+        <label class="opt"><input type="checkbox" name="pq6" value="5"><span class="lab">A battery &ldquo;zapper&rdquo; comb on a child with epilepsy</span></label>
+      </div>
+      <div class="btn-row"><button class="btn green" onclick="checkSATA('pq6')">Check selection</button></div>
+      <div class="feedback" id="fb_pq6"></div>
+    </div>
+  </div>
+
+  <!-- PQ7 -->
+  <div class="activity" data-activity id="a-pq7">
+    <div class="q" data-q="pq7">
+      <span class="q-tag">Case · triage &amp; referral</span>
+      <p class="q-stem"><b>Q7.</b> Which presentation most clearly warrants <b>referral to a physician</b> rather than pharmacy self-care?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pq7" value="0"><span class="lab">Itching at the nape with visible live lice</span></label>
+        <label class="opt"><input type="radio" name="pq7" value="1"><span class="lab">Weeping, crusting scalp with tender, enlarged neck lymph nodes</span></label>
+        <label class="opt"><input type="radio" name="pq7" value="2"><span class="lab">Nits 1 cm from the scalp with no live lice found</span></label>
+        <label class="opt"><input type="radio" name="pq7" value="3"><span class="lab">A 7-year-old with a first-ever infestation</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('pq7')">Check answer</button></div>
+      <div class="feedback" id="fb_pq7"></div>
+    </div>
+  </div>
+
+  <!-- PQ8 -->
+  <div class="activity" data-activity id="a-pq8">
+    <div class="q" data-q="pq8">
+      <span class="q-tag">Higher-order · comparative efficacy</span>
+      <div class="q-vignette"><b>Q8.</b> In trials, spinosad achieved ~84–87% cure vs ~43–45% for permethrin. A family has <b>documented permethrin failure</b> despite correct technique, timing and contact treatment.</div>
+      <p class="q-stem">Which statement best guides therapy?</p>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pq8" value="0"><span class="lab">Simply repeat permethrin more frequently</span></label>
+        <label class="opt"><input type="radio" name="pq8" value="1"><span class="lab">Spinosad is ovicidal and outperforms permethrin, making it a reasonable next-class option (≥ 6 months)</span></label>
+        <label class="opt"><input type="radio" name="pq8" value="2"><span class="lab">Spinosad is OTC and interchangeable with permethrin</span></label>
+        <label class="opt"><input type="radio" name="pq8" value="3"><span class="lab">Spinosad must never be used after permethrin</span></label>
+      </div>
+      <div class="btn-row"><button class="btn" onclick="checkMCQ('pq8')">Check answer</button></div>
+      <div class="feedback" id="fb_pq8"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============ SECTION 9 · WRAP ============ -->
+<section class="section" id="s-wrap">
+  <div class="sec-head">
+    <div class="sec-num">★</div>
+    <div class="sec-meta">
+      <div class="sec-kicker">Consolidation</div>
+      <h2 class="sec-title">Key takeaways — therapy &amp; preparations</h2>
+    </div>
+    <span class="time-pill">⏱ 2 min</span>
+  </div>
+  <div class="takeaways">
+    <div class="ta"><div class="n">1</div><div class="t"><b>Start OTC, escalate by class.</b> Permethrin 1% or pyrethrins+PBO first; if it truly fails, switch to a prescription agent — and prefer an <b>ovicidal</b> one (malathion, spinosad, ivermectin).</div></div>
+    <div class="ta"><div class="n">2</div><div class="t"><b>Preparation is the medicine.</b> Permethrin on <b>damp</b> hair after a <b>non-conditioning</b> shampoo; everything else on <b>DRY</b> hair. Full saturation, correct contact time, rinse over a sink.</div></div>
+    <div class="ta"><div class="n">3</div><div class="t"><b>Retreat to the life cycle.</b> Non-ovicidal agents need a second dose ~<b>day 9</b> (or days 0·7·13–15) to catch nymphs before they lay.</div></div>
+    <div class="ta"><div class="n">4</div><div class="t"><b>Mind the age limits.</b> Benzyl alcohol, spinosad, ivermectin ≥ 6 months; malathion contraindicated &lt; 24 months; permethrin the safest early option; refer neonates.</div></div>
+    <div class="ta"><div class="n">5</div><div class="t"><b>&ldquo;Failure&rdquo; is usually technique.</b> Check application → retreatment timing → reinfestation <i>before</i> concluding resistance. Then switch class.</div></div>
+    <div class="ta"><div class="n">6</div><div class="t"><b>Proportionate home care + safety.</b> Clean only 48-hour items; never petrol/kerosene, animal products, or hot dryers to &ldquo;kill&rdquo; lice.</div></div>
+  </div>
+  <div class="callout pearl" style="margin-top:18px"><span class="ic">🎓</span><b>You've finished the module.</b> If the progress bar is full, you've worked every activity. Revisit any section from the top navigation — and remember, <b>counselling is treatment</b>: correct technique and de-stigmatising advice cure as much as the lotion does.</div>
+  <p style="text-align:center;color:var(--ink-soft);font-size:.86rem;margin-top:18px">Dr. Samar J. Melhem · Parapharmaceuticals · School of Pharmacy, University of Jordan · sa.melhem@ju.edu.jo · Office 225</p>
+</section>
+
+<!--SECTIONS-->
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="fc"><b>Dr. Samar J. Melhem</b> · Parapharmaceuticals · School of Pharmacy, University of Jordan</div>
+      <div class="fc">sa.melhem@ju.edu.jo · Office 225</div>
+      <div class="fnote">Reference: <i>Handbook of Nonprescription Drugs</i> — Chapter 37 (Pediculosis).</div>
+    </div>
+    <div class="fc" style="text-align:right">Complete the activities<br>to fill the progress bar ↑</div>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   INTERACTION ENGINE  (answers are NOT stored in the visible HTML —
+   they live only in the decoded KEY object and are revealed only after
+   the learner attempts an activity)
+   ===================================================================== */
+var KEY = {};
+try{ KEY = JSON.parse(atob("eyJyZWNhbGxfbWF0Y2giOiB7Im5pdCI6ICJtX2VnZyIsICJueW1waCI6ICJtX2ltbWF0dXJlIiwgIm92aWNpZGFsIjogIm1fa2lsbHNlZ2ciLCAicGVkaWN1bGljaWRlIjogIm1fa2lsbHNsaWNlIiwgImluc3RhciI6ICJtX3N0YWdlIn0sICJyZWNhbGxfbWF0Y2hfX21zZyI6ICJOaXQgPSBlZ2cgb3IgZW1wdHkgY2FzaW5nOyBueW1waCA9IGltbWF0dXJlIGxvdXNlOyBpbnN0YXIgPSBhIHN0YWdlIGJldHdlZW4gbW91bHRzLiIsICJyZWNhbGxfbWNxIjogeyJjb3JyZWN0IjogMSwgImV4cGxhaW4iOiAiT25seSBhIGxpdmUsIG1vdmluZyBsb3VzZSBjb25maXJtcyBhbiBBQ1RJVkUgaW5mZXN0YXRpb24uIE5pdHMgKGVzcGVjaWFsbHkgZmFyIGZyb20gdGhlIHNjYWxwKSBtYXkgYmUgb2xkIGhhdGNoZWQgY2FzaW5nczsgaXRjaGluZyBpcyBub24tc3BlY2lmaWMgYW5kIGNhbiBsYWcgd2Vla3M7IGZsZWNrcyB0aGF0IGZsaWNrIG9mZiBlYXNpbHkgYXJlIHVzdWFsbHkgZGFuZHJ1ZmYgb3IgaGFpciBjYXN0cy4ifSwgInNvcnRfYWNjZXNzIjogeyJwZXJtZXRocmluIjogIm90YyIsICJweXJldGhyaW5zIjogIm90YyIsICJtYWxhdGhpb24iOiAicngiLCAiYmVuenlsIjogInJ4IiwgInNwaW5vc2FkIjogInJ4IiwgIml2ZXJtZWN0aW4iOiAicngiLCAiY3JvdGFtaXRvbiI6ICJyeCJ9LCAic29ydF9hY2Nlc3NfX21zZyI6ICJQZXJtZXRocmluIDElIGFuZCBweXJldGhyaW5zK1BCTyBhcmUgdGhlIE9UQyBmaXJzdC1saW5lIGFnZW50czsgbWFsYXRoaW9uLCBiZW56eWwgYWxjb2hvbCwgc3Bpbm9zYWQsIGl2ZXJtZWN0aW4gYW5kIGNyb3RhbWl0b24gYXJlIHByZXNjcmlwdGlvbi4iLCAic29ydF9vdmljaWRhbCI6IHsibWFsYXRoaW9uIjogIm92aWNpZGFsIiwgInNwaW5vc2FkIjogIm92aWNpZGFsIiwgIml2ZXJtZWN0aW4iOiAib3ZpY2lkYWwiLCAicGVybWV0aHJpbiI6ICJub3QiLCAicHlyZXRocmlucyI6ICJub3QiLCAiYmVuenlsIjogIm5vdCJ9LCAic29ydF9vdmljaWRhbF9fbXNnIjogIkFwcHJlY2lhYmx5IG92aWNpZGFsOiBtYWxhdGhpb24sIHNwaW5vc2FkLCBpdmVybWVjdGluLiBQZXJtZXRocmluIGlzIG9ubHkgcGFydGx5IG92aWNpZGFsOyBweXJldGhyaW5zK1BCTyBhbmQgYmVuenlsIGFsY29ob2wgYXJlIG5vdCwgc28gYWxsIHRocmVlIG5lZWQgcmV0cmVhdG1lbnQuIiwgIm1hdGNoX21lY2giOiB7InNfcGVybSI6ICJjX25hIiwgInNfcGJvIjogImNfcGJvIiwgInNfbWFsIjogImNfYWNoZSIsICJzX2JlbnoiOiAiY19zcGlyIiwgInNfc3BpbiI6ICJjX25ldXJvIiwgInNfaXZlciI6ICJjX2NsIn0sICJtYXRjaF9tZWNoX19tc2ciOiAiTWVjaGFuaXNtIGRyaXZlcyB0aGUgcHJlcGFyYXRpb246IG5ldXJvdG94aW5zIG5lZWQgY29udGFjdCB0aW1lOyB0aGUgYXNwaHl4aWFudCBuZWVkcyB0b3RhbCBjb3ZlcmFnZTsgUEJPIG9ubHkgc3VwcG9ydHMgdGhlIHB5cmV0aHJpbi4iLCAibWVjaF9tY3EiOiB7ImNvcnJlY3QiOiAxLCAiZXhwbGFpbiI6ICJQQk8gKHBpcGVyb255bCBidXRveGlkZSkgaGFzIG5vIHBlZGljdWxpY2lkYWwgYWN0aW9uIGFsb25lLiBJdCBpcyBhIHN5bmVyZ2lzdDogaXQgaW5oaWJpdHMgdGhlIGxvdXNlJ3MgZGV0b3hpZnlpbmcgZW56eW1lcyBzbyB0aGUgcHlyZXRocmluIGlzIG5vdCBicm9rZW4gZG93biBhcyBxdWlja2x5IGFuZCB3b3JrcyBiZXR0ZXIuIn0sICJzZXFfcGVybWV0aHJpbiI6IFsiczEiLCAiczIiLCAiczMiLCAiczQiLCAiczUiLCAiczYiXSwgInNlcV9wZXJtZXRocmluX19tc2ciOiAiV2FzaCB3aXRoIGEgbm9uLWNvbmRpdGlvbmluZyBzaGFtcG9vLCB0b3dlbC1kcnkgdG8gZGFtcCwgYXBwbHkgZnJvbSB0aGUgbmFwZSBvdXR3YXJkLCBsZWF2ZSAxMCBtaW4sIHJpbnNlIG92ZXIgYSBzaW5rIGFuZCBjb21iLCB0aGVuIHJlY2hlY2sgYW5kIHJldHJlYXQgYXJvdW5kIGRheSA5LiIsICJjbG96ZV9jb3Vuc2VsIjogeyJjMSI6ICJkcnkiLCAiYzIiOiAidDgxMiIsICJjMyI6ICJmbGFtIiwgImM0IjogImhlYXQiLCAiYzUiOiAiYWlyIiwgImM2IjogImNpMjQifSwgImNsb3plX2NvdW5zZWxfX21zZyI6ICJNYWxhdGhpb246IERSWSBoYWlyLCA4LTEyIGhvdXJzLCBoaWdobHkgZmxhbW1hYmxlLCBhdm9pZCBoYWlyIGRyeWVycyBhbmQgZmxhbWVzLCBhaXItZHJ5LCBjb250cmFpbmRpY2F0ZWQgdW5kZXIgMjQgbW9udGhzLiIsICJlcnJfbWNxIjogeyJjb3JyZWN0IjogMSwgImV4cGxhaW4iOiAiQ29uZGl0aW9uZXJzIGFuZCB0aGUgc2lsaWNvbmVzIGluIDItaW4tMSBzaGFtcG9vcyBjb2F0IHRoZSBoYWlyIHNoYWZ0IGFuZCBzdHJpcCBwZXJtZXRocmluJ3MgcmVzaWR1YWwgYWN0aXZpdHksIGxldHRpbmcgaGF0Y2hsaW5ncyBzdXJ2aXZlLiBVc2UgYSBwbGFpbiBub24tY29uZGl0aW9uaW5nIHNoYW1wb28uIFJpbnNpbmcgb3ZlciB0aGUgc2luaywgYSBmdWxsIDEwLW1pbnV0ZSBjb250YWN0IGFuZCBhIGRheS05IHJldHJlYXQgYXJlIGFsbCBjb3JyZWN0LiJ9LCAiZGF5OV9tY3EiOiB7ImNvcnJlY3QiOiAxLCAiZXhwbGFpbiI6ICJObyBPVEMgcGVkaWN1bGljaWRlIGlzIGZ1bGx5IG92aWNpZGFsLiBSZXRyZWF0aW5nIGFyb3VuZCBkYXkgOSBraWxscyBueW1waHMgaGF0Y2hlZCBmcm9tIHN1cnZpdmluZyBlZ2dzLCBhZnRlciBhbGwgZWdncyBoYXZlIGhhdGNoZWQgYnV0IGJlZm9yZSB0aG9zZSBueW1waHMgbWF0dXJlIChhYm91dCBkYXkgOS0xMCkgYW5kIGxheSBhIG5ldyBnZW5lcmF0aW9uLiJ9LCAiY2FsY19tY3EiOiB7ImNvcnJlY3QiOiAyLCAiZXhwbGFpbiI6ICIxMiBtbSBkaXZpZGVkIGJ5IGFib3V0IDEwIG1tIHBlciBtb250aCBpcyByb3VnaGx5IDEuMiBtb250aHMsIGFib3V0IDUgd2Vla3Mgb2YgZ3Jvd3RoLiBCZWNhdXNlIGVnZ3MgYXJlIGxhaWQgd2l0aGluIDMtNCBtbSBvZiB0aGUgc2NhbHAsIGEgbml0IDEyIG1tIG91dCBpcyBvbGQgYW5kIGFsbW9zdCBjZXJ0YWlubHkgYW4gZW1wdHksIGhhdGNoZWQgY2FzaW5nLCBub3QgcHJvb2Ygb2YgYWN0aXZlIGluZmVzdGF0aW9uLiJ9LCAic2VxX2ZhaWx1cmUiOiBbImYxIiwgImYyIiwgImYzIiwgImY0Il0sICJzZXFfZmFpbHVyZV9fbXNnIjogIkNoZWNrIHRlY2huaXF1ZSBmaXJzdCAoYXBwbGljYXRpb24gZXJyb3IpLCB0aGVuIHJldHJlYXRtZW50IHRpbWluZywgdGhlbiByZWluZmVzdGF0aW9uIGZyb20gYSBjb250YWN0LCBhbmQgb25seSB0aGVuIGNvbmNsdWRlIHRydWUgcHJvZHVjdCByZXNpc3RhbmNlLiIsICJyZXNpc3RfbWNxIjogeyJjb3JyZWN0IjogMSwgImV4cGxhaW4iOiAiV2l0aCB0ZWNobmlxdWUsIHRpbWluZyBhbmQgY29udGFjdHMgYWxsIGV4Y2x1ZGVkLCBzdXNwZWN0IHRydWUgcmVzaXN0YW5jZSAod2VsbCBkb2N1bWVudGVkIGZvciBweXJldGhyaW5zIGFuZCBwZXJtZXRocmluKS4gU3dpdGNoIGNsYXNzIHRvIG1hbGF0aGlvbiwgc3Bpbm9zYWQgb3IgaXZlcm1lY3RpbiwgcHJlZmVycmluZyBhbiBvdmljaWRhbCBhZ2VudC4gT3JhbCBjby10cmltb3hhem9sZSBpcyBhIGxhc3QgcmVzb3J0LCBub3QgZmlyc3QgZXNjYWxhdGlvbjsgcmVwZWF0aW5nIGEgZmFpbGVkIGFnZW50IG9yIHNoYXZpbmcgYXJlIG5vdCBldmlkZW5jZS1iYXNlZC4ifSwgIm1hcmtldF9tYXRjaCI6IHsicGFyYXBsdXMiOiAiYV9jb21ibyIsICJwcmVzY2FiIjogImFfcGVybSIsICJldXJheCI6ICJhX2Nyb3QifSwgIm1hcmtldF9tYXRjaF9fbXNnIjogIkFsd2F5cyByZWFkIHRoZSBhY3RpdmUsIG5vdCB0aGUgYnJhbmQ6IFBhcmEgUGx1cyA9IG1hbGF0aGlvbiArIHB5cmV0aHJpbnMgKyBQQk87IFByZXNjYWIgPSBwZXJtZXRocmluOyBFdXJheCA9IGNyb3RhbWl0b24uIiwgImNsb3plX21hcmtldCI6IHsiazEiOiAiY29tYm8iLCAiazIiOiAicGxhbnQiLCAiazMiOiAicGVybSIsICJrNCI6ICJsZWFzdCIsICJrNSI6ICJjcm90IiwgIms2IjogInNjYWIiLCAiazciOiAib2ZmIn0sICJjbG96ZV9tYXJrZXRfX21zZyI6ICJQYXJhIFBsdXMgaXMgYSB0aHJlZS1pbi1vbmU7IHNjcmVlbiBmb3IgY2hyeXNhbnRoZW11bS9wbGFudCBhbGxlcmd5LiBQcmVzY2FiIGlzIHBlcm1ldGhyaW4gKGNoZWNrIHRoZSBzdHJlbmd0aCkuIEV1cmF4IGlzIGNyb3RhbWl0b24sIGEgc2NhYmllcyBhZ2VudCB1c2VkIG9mZi1sYWJlbC4iLCAicHExIjogeyJjb3JyZWN0IjogMiwgImV4cGxhaW4iOiAiQXQgNSBtb250aHMsIGJlbnp5bCBhbGNvaG9sLCBzcGlub3NhZCBhbmQgaXZlcm1lY3RpbiBhcmUgYWxsIHJlc3RyaWN0ZWQgdG8gNiBtb250aHMgYW5kIG9sZGVyLCBhbmQgbWFsYXRoaW9uIGlzIGNvbnRyYWluZGljYXRlZCB1bmRlciAyNCBtb250aHMuIFBlcm1ldGhyaW4gMSUgKGxhYmVsbGVkIGZyb20gYWJvdXQgMiBtb250aHMpIGlzIHRoZSBsZWFzdC10b3hpYyBhcHByb3ByaWF0ZSBvcHRpb24sIHdpdGggd2V0IGNvbWJpbmcgYXMgYSBzYWZlIGFkanVuY3QuIFJlZmVyIGFueSBuZW9uYXRlIHVuZGVyIGFib3V0IDIgbW9udGhzIG9yIGlmIHRoZXJlIGlzIGRvdWJ0LiJ9LCAicHEyIjogeyJjb3JyZWN0IjogMSwgImV4cGxhaW4iOiAiTWFsYXRoaW9uIChPdmlkZSkgaXMgNzglIGlzb3Byb3B5bCBhbGNvaG9sLCBoaWdobHkgZmxhbW1hYmxlLCBhbmQgc3RheXMgb24gOC0xMiBob3Vycy4gVGhlIHNhZmV0eS1jcml0aWNhbCBpbnN0cnVjdGlvbiBpczogbm8gaGFpciBkcnllcnMsIGZsYXQgb3IgY3VybGluZyBpcm9ucywgZmxhbWVzIG9yIHNtb2tpbmcgd2hpbGUgdGhlIGhhaXIgaXMgd2V0LCBhbmQgbGV0IGl0IGFpci1kcnkuIEl0IGdvZXMgb24gRFJZIGhhaXIgKG5vdCBkYW1wIGZvciAxMCBtaW51dGVzKSwgaXMgcmluc2VkIG92ZXIgYSBzaW5rLCBhbmQgaXMgbmV2ZXIgY29uZGl0aW9uZWQgZmlyc3QuIn0sICJwcTMiOiB7ImNvcnJlY3QiOiBbMSwgMywgNV0sICJleHBsYWluIjogIkFwcHJlY2lhYmx5IG92aWNpZGFsOiBtYWxhdGhpb24sIHNwaW5vc2FkIGFuZCBpdmVybWVjdGluLCBzbyBhIHNpbmdsZSBjb3Vyc2UgY2FuIGN1cmUuIFBlcm1ldGhyaW4gaXMgb25seSBwYXJ0bHkgb3ZpY2lkYWwsIGFuZCBweXJldGhyaW5zK1BCTyBhbmQgYmVuenlsIGFsY29ob2wgYXJlIG5vdCBvdmljaWRhbCwgc28gdGhvc2UgcmVxdWlyZSByZXRyZWF0bWVudC4ifSwgInBxNCI6IHsiY29ycmVjdCI6IDEsICJleHBsYWluIjogIkl2ZXJtZWN0aW4gcGFyYWx5c2VzIGxpY2UgYnkgb3BlbmluZyBjaGxvcmlkZSBjaGFubmVscy4gRXZlbiBpZiB0cmVhdGVkIGVnZ3MgaGF0Y2gsIHRoZSBueW1waHMgaGF2ZSBwaGFyeW5nZWFsIG11c2NsZSBwYXJhbHlzaXMsIGNhbm5vdCBmZWVkLCBhbmQgZGllLCBzbyBvbmUgYXBwbGljYXRpb24gdXN1YWxseSBzdWZmaWNlcy4gVGhlIGVmZmVjdCBpcyB0b3BpY2FsLCBub3Qgc3lzdGVtaWMuIn0sICJwcTUiOiB7ImNvcnJlY3QiOiAxLCAiZXhwbGFpbiI6ICJFZ2dzIGFyZSBjZW1lbnRlZCB3aXRoaW4gMy00IG1tIG9mIHRoZSBzY2FscCwgc28gbml0cyBvbmx5IGFib3V0IDIgbW0gb3V0IHdlcmUgbGFpZCB3aXRoaW4gZGF5cy4gV2l0aCBhIGxpdmUgbG91c2UgcHJlc2VudCwgdGhpcyBpcyBhbiBhY3RpdmUsIG9uZ29pbmcgaW5mZXN0YXRpb246IHJldHJlYXQsIGNvbnNpZGVyIGVzY2FsYXRpbmcgY2xhc3MsIGFuZCBjaGVjayBjb250YWN0cy4gSGVhZCBsaWNlIHRyYW5zbWl0IG5vIGRpc2Vhc2UuIn0sICJwcTYiOiB7ImNvcnJlY3QiOiBbMCwgMiwgMywgNV0sICJleHBsYWluIjogIldhcm4gYWdhaW5zdCBwZXRyb2wva2Vyb3NlbmUgKGJ1cm5zLCBwb2lzb25pbmcpLCB2ZXRlcmluYXJ5IHByb2R1Y3RzIChub3QgZm9yIGh1bWFucyksIGhvdCBoYWlyIGRyeWVycyB0byBraWxsIGxpY2UgKG1ha2UgbGljZSBhaXJib3JuZSBhbmQgYXJlIGRhbmdlcm91cyBvdmVyIGZsYW1tYWJsZSBsb3Rpb25zKSwgYW5kIHphcHBlciBjb21icyBpbiBzZWl6dXJlIGRpc29yZGVycyBvciBwYWNlbWFrZXJzLiBXZXQgY29tYmluZyB3aXRoIGNvbmRpdGlvbmVyIGFuZCB3YXNoaW5nIDQ4LWhvdXIgaXRlbXMgYXQgNTQgQyBvciBob3R0ZXIgYXJlIGJvdGggc2FmZSwgcmVjb21tZW5kZWQgbWVhc3VyZXMuIn0sICJwcTciOiB7ImNvcnJlY3QiOiAxLCAiZXhwbGFpbiI6ICJXZWVwaW5nLCBjcnVzdGluZyBhbmQgdGVuZGVyLCBlbmxhcmdlZCBseW1waCBub2RlcyBzaWduYWwgc2Vjb25kYXJ5IGJhY3RlcmlhbCBpbmZlY3Rpb24gKGltcGV0aWdvLCBvY2Nhc2lvbmFsbHkgTVJTQSk6IHJlZmVyLiBWaXNpYmxlIGxpdmUgbGljZSB3aXRoIGl0Y2ggaXMgcm91dGluZSBzZWxmLWNhcmU7IG5pdHMgMSBjbSBvdXQgd2l0aCBubyBsaXZlIGxpY2UgaXMgbGlrZWx5IG9sZCAocmVhc3N1cmUpOyBhbmQgYSBmaXJzdCBpbmZlc3RhdGlvbiBpbiBhIDcteWVhci1vbGQgaXMgc3RyYWlnaHRmb3J3YXJkIHNlbGYtY2FyZS4ifSwgInBxOCI6IHsiY29ycmVjdCI6IDEsICJleHBsYWluIjogIlNwaW5vc2FkIGlzIG92aWNpZGFsIGFuZCBjbGVhcmx5IG91dHBlcmZvcm1zIHBlcm1ldGhyaW4gKGFib3V0IDg0LTg3JSB2cyA0My00NSUpLCBtYWtpbmcgaXQgYSByYXRpb25hbCBuZXh0LWNsYXNzIGNob2ljZSBhZnRlciBkb2N1bWVudGVkIHBlcm1ldGhyaW4gZmFpbHVyZSAocHJlc2NyaXB0aW9uLW9ubHksIGFwcHJvdmVkIDYgbW9udGhzIGFuZCBvbGRlcikuIFJlcGVhdGluZyBhIGZhaWxlZCBhZ2VudCBpcyBub3QgbG9naWNhbDsgc3Bpbm9zYWQgaXMgUngsIG5vdCBPVEM7IGFuZCB0aGVyZSBpcyBubyBydWxlIGFnYWluc3QgdXNpbmcgaXQgYWZ0ZXIgcGVybWV0aHJpbi4ifX0=")); }catch(e){ KEY = {}; }
+
+/* ---------- progress tracking ---------- */
+var DONE = {};
+function markDone(id){
+  if(DONE[id]) return;
+  DONE[id]=true;
+  updateProgress();
+}
+function updateProgress(){
+  var total = window.__ACTIVITY_COUNT__ || 1;
+  var n = Object.keys(DONE).length;
+  var pct = Math.min(100, Math.round(n/total*100));
+  var bar=document.getElementById('progBar');
+  if(bar) bar.style.width = pct+'%';
+}
+
+/* ---------- feedback helper ---------- */
+function showFeedback(el, kind, html){
+  if(!el) return;
+  el.className='feedback show '+kind;
+  var icon = kind==='good'?'✅':(kind==='bad'?'❌':'⚠️');
+  el.innerHTML='<span class="ic">'+icon+'</span>'+html;
+}
+
+/* =====================================================================
+   1) CHIP → SLOT   (drag-and-drop + click-to-place, mobile friendly)
+   ===================================================================== */
+var pickedChip=null;
+function chipPick(chip){
+  if(chip.classList.contains('locked')) return;
+  if(pickedChip===chip){ chip.classList.remove('picked'); pickedChip=null; return; }
+  if(pickedChip) pickedChip.classList.remove('picked');
+  pickedChip=chip; chip.classList.add('picked');
+}
+function slotAccept(slot){
+  if(!pickedChip) return;
+  // if slot already holds a chip, return it to its bank
+  var bankId=pickedChip.getAttribute('data-bank');
+  var existing=slot.querySelector('.chip');
+  var bank=document.getElementById(bankId);
+  if(existing){ bank.appendChild(existing); }
+  slot.appendChild(pickedChip);
+  slot.classList.add('filled');
+  slot.classList.remove('correct','incorrect');
+  pickedChip.classList.remove('picked');
+  pickedChip=null;
+}
+function bankReturn(bank){
+  if(!pickedChip) return;
+  bank.appendChild(pickedChip);
+  pickedChip.classList.remove('picked');
+  pickedChip=null;
+  // clean empty slot styling
+  document.querySelectorAll('.slot').forEach(function(s){ if(!s.querySelector('.chip')) s.classList.remove('filled','correct','incorrect'); });
+}
+/* native drag */
+function chipDragStart(e){ var t=e.target.closest('.chip'); if(!t||t.classList.contains('locked')){e.preventDefault();return;} pickedChip=t; t.classList.add('dragging'); if(e.dataTransfer){e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text','x');} }
+function chipDragEnd(e){ var t=e.target.closest('.chip'); if(t) t.classList.remove('dragging'); }
+function slotDragOver(e){ e.preventDefault(); e.currentTarget.classList.add('over'); }
+function slotDragLeave(e){ e.currentTarget.classList.remove('over'); }
+function slotDrop(e){ e.preventDefault(); e.currentTarget.classList.remove('over'); slotAccept(e.currentTarget); }
+function bankDrop(e){ e.preventDefault(); if(pickedChip){ bankReturn(e.currentTarget); } }
+
+function checkPlacement(groupId, fbId){
+  var map=KEY[groupId]||{};
+  var slots=document.querySelectorAll('[data-group="'+groupId+'"] .slot');
+  var total=slots.length, correct=0, filled=0;
+  slots.forEach(function(s){
+    var chip=s.querySelector('.chip');
+    s.classList.remove('correct','incorrect');
+    if(!chip) return;
+    filled++;
+    var want=map[s.getAttribute('data-slot')];
+    if(chip.getAttribute('data-chip')===want){ s.classList.add('correct'); chip.classList.add('locked'); correct++; }
+    else { s.classList.add('incorrect'); }
+  });
+  var fb=document.getElementById(fbId);
+  if(filled<total){ showFeedback(fb,'partial','<b>Keep going —</b> place a card in every row before checking. ('+filled+'/'+total+' filled)'); return; }
+  if(correct===total){ showFeedback(fb,'good','<b>All correct!</b> '+(KEY[groupId+'__msg']||'Every card is in the right place.')); markDone(groupId); }
+  else{ showFeedback(fb,'bad','<b>'+correct+' of '+total+' correct.</b> The green rows are right — move the cards in the red rows and check again.'); }
+}
+function resetPlacement(groupId){
+  var wrap=document.querySelector('[data-group="'+groupId+'"]');
+  var bankMap={};
+  wrap.querySelectorAll('.chip-bank').forEach(function(b){ bankMap[b.id]=b; });
+  wrap.querySelectorAll('.slot .chip').forEach(function(c){
+    c.classList.remove('locked','picked');
+    var b=bankMap[c.getAttribute('data-bank')];
+    if(b) b.appendChild(c);
+  });
+  wrap.querySelectorAll('.slot').forEach(function(s){ s.classList.remove('filled','correct','incorrect'); });
+  var fb=wrap.querySelector('.feedback'); if(fb){ fb.className='feedback'; fb.innerHTML=''; }
+}
+
+/* =====================================================================
+   2) MATCHING GAME  (click left, click right)
+   ===================================================================== */
+var matchSel={};
+function matchClick(el, side, groupId){
+  if(el.classList.contains('done')) return;
+  var fb=document.getElementById('fb_'+groupId);
+  var cur=matchSel[groupId]||{};
+  // toggle selection on same side
+  document.querySelectorAll('[data-mgroup="'+groupId+'"][data-side="'+side+'"] .mitem').forEach(function(m){ if(m!==el) m.classList.remove('sel'); });
+  el.classList.toggle('sel');
+  cur[side]= el.classList.contains('sel') ? el : null;
+  matchSel[groupId]=cur;
+  if(cur.left && cur.right){
+    var lk=cur.left.getAttribute('data-id');
+    var rk=cur.right.getAttribute('data-id');
+    var map=KEY[groupId]||{};
+    if(map[lk]===rk){
+      cur.left.classList.add('done'); cur.right.classList.add('done');
+      cur.left.classList.remove('sel'); cur.right.classList.remove('sel');
+      matchSel[groupId]={};
+      var totalPairs=document.querySelectorAll('[data-mgroup="'+groupId+'"][data-side="left"] .mitem').length;
+      var donePairs=document.querySelectorAll('[data-mgroup="'+groupId+'"][data-side="left"] .mitem.done').length;
+      if(donePairs===totalPairs){ showFeedback(fb,'good','<b>Perfect match!</b> '+(KEY[groupId+'__msg']||'All pairs connected correctly.')); markDone(groupId); }
+      else { showFeedback(fb,'good','<b>Matched!</b> '+donePairs+' of '+totalPairs+' pairs done — keep going.'); }
+    } else {
+      cur.left.classList.add('wrong'); cur.right.classList.add('wrong');
+      showFeedback(fb,'bad','<b>Not a pair.</b> Look again at the mechanism/property — then try another combination.');
+      var a=cur.left,b=cur.right;
+      setTimeout(function(){ a.classList.remove('wrong','sel'); b.classList.remove('wrong','sel'); },380);
+      matchSel[groupId]={};
+    }
+  }
+}
+
+/* =====================================================================
+   3) MCQ (single) + SATA (multi)
+   ===================================================================== */
+function checkMCQ(qid){
+  var k=KEY[qid]; if(!k) return;
+  var chosen=document.querySelector('input[name="'+qid+'"]:checked');
+  var fb=document.getElementById('fb_'+qid);
+  if(!chosen){ showFeedback(fb,'partial','<b>Pick an answer</b> before checking.'); return; }
+  var opts=document.querySelectorAll('[data-q="'+qid+'"] .opt');
+  opts.forEach(function(o,i){
+    o.classList.remove('is-correct','is-wrong','dim');
+    var inp=o.querySelector('input');
+    if(i===k.correct) o.classList.add('is-correct');
+    else if(inp.checked) o.classList.add('is-wrong');
+    else o.classList.add('dim');
+    inp.disabled=true;
+  });
+  var idx=parseInt(chosen.value,10);
+  if(idx===k.correct){ showFeedback(fb,'good','<b>Correct.</b> '+k.explain); markDone(qid); }
+  else{ showFeedback(fb,'bad','<b>Not quite.</b> '+k.explain); markDone(qid); }
+}
+function checkSATA(qid){
+  var k=KEY[qid]; if(!k) return;
+  var boxes=document.querySelectorAll('input[name="'+qid+'"]');
+  var chosen=[]; boxes.forEach(function(b,i){ if(b.checked) chosen.push(i); });
+  var fb=document.getElementById('fb_'+qid);
+  if(chosen.length===0){ showFeedback(fb,'partial','<b>Select all that apply</b> before checking.'); return; }
+  var want=k.correct;
+  var opts=document.querySelectorAll('[data-q="'+qid+'"] .opt');
+  var allRight=true;
+  opts.forEach(function(o,i){
+    o.classList.remove('is-correct','is-wrong','is-missed','dim');
+    var inp=o.querySelector('input'); inp.disabled=true;
+    var shouldBe=want.indexOf(i)>-1;
+    if(shouldBe && inp.checked) o.classList.add('is-correct');
+    else if(shouldBe && !inp.checked){ o.classList.add('is-missed'); allRight=false; }
+    else if(!shouldBe && inp.checked){ o.classList.add('is-wrong'); allRight=false; }
+    else o.classList.add('dim');
+  });
+  if(allRight){ showFeedback(fb,'good','<b>All correct.</b> '+k.explain); }
+  else{ showFeedback(fb,'partial','<b>Review the highlights.</b> Green = correct choices, red = should not be selected. '+k.explain); }
+  markDone(qid);
+}
+
+/* =====================================================================
+   4) CHOOSE-FROM-LIST (cloze selects)
+   ===================================================================== */
+function checkSelects(groupId){
+  var map=KEY[groupId]||{};
+  var sels=document.querySelectorAll('[data-cloze="'+groupId+'"] select');
+  var total=sels.length, correct=0, answered=0;
+  sels.forEach(function(s){
+    s.classList.remove('ok','bad');
+    if(s.value===''){ return; }
+    answered++;
+    if(s.value===map[s.getAttribute('data-sel')]){ s.classList.add('ok'); correct++; }
+    else s.classList.add('bad');
+  });
+  var fb=document.getElementById('fb_'+groupId);
+  if(answered<total){ showFeedback(fb,'partial','<b>Fill every blank</b> first. ('+answered+'/'+total+')'); return; }
+  if(correct===total){ showFeedback(fb,'good','<b>Spot on.</b> '+(KEY[groupId+'__msg']||'The whole counselling script is correct.')); markDone(groupId); }
+  else{ showFeedback(fb,'bad','<b>'+correct+'/'+total+' correct.</b> Fix the red dropdowns and check again.'); }
+}
+
+/* =====================================================================
+   5) SEQUENCE (reorder with up/down)
+   ===================================================================== */
+function seqMove(btn, dir){
+  var item=btn.closest('.seq-item');
+  var list=item.parentNode;
+  if(dir<0 && item.previousElementSibling) list.insertBefore(item, item.previousElementSibling);
+  if(dir>0 && item.nextElementSibling) list.insertBefore(item.nextElementSibling, item);
+  renumberSeq(list);
+}
+function renumberSeq(list){
+  var i=1; list.querySelectorAll('.seq-item .grip').forEach(function(g){ g.textContent=i++; });
+}
+function checkSequence(groupId){
+  var want=KEY[groupId]||[];
+  var items=document.querySelectorAll('[data-seq="'+groupId+'"] .seq-item');
+  var correct=0;
+  items.forEach(function(it,i){
+    it.classList.remove('correct','incorrect');
+    if(it.getAttribute('data-id')===want[i]){ it.classList.add('correct'); correct++; }
+    else it.classList.add('incorrect');
+  });
+  var fb=document.getElementById('fb_'+groupId);
+  if(correct===items.length){ showFeedback(fb,'good','<b>Correct order!</b> '+(KEY[groupId+'__msg']||'')); markDone(groupId); }
+  else{ showFeedback(fb,'bad','<b>'+correct+'/'+items.length+' in position.</b> Green rows are right; reorder the red ones.'); }
+}
+
+/* =====================================================================
+   6) BUCKET SORT  (many chips per zone)
+   ===================================================================== */
+function bucketAccept(zone){
+  if(!pickedChip) return;
+  zone.querySelector('.zone-drop').appendChild(pickedChip);
+  zone.classList.remove('correct-z','incorrect-z');
+  pickedChip.classList.remove('picked');
+  pickedChip=null;
+}
+function bucketDrop(e){ e.preventDefault(); e.currentTarget.classList.remove('over'); bucketAccept(e.currentTarget); }
+function checkBuckets(groupId, fbId){
+  var map=KEY[groupId]||{};
+  var wrap=document.querySelector('[data-buckets="'+groupId+'"]');
+  var bank=wrap.querySelector('.chip-bank');
+  var chips=wrap.querySelectorAll('.zone-drop .chip');
+  var placedTotal=chips.length;
+  var allChips=wrap.querySelectorAll('.chip').length;
+  var correct=0;
+  chips.forEach(function(c){
+    var zone=c.closest('.dropzone');
+    if(map[c.getAttribute('data-chip')]===zone.getAttribute('data-zone')){ c.classList.add('locked'); correct++; }
+    else { c.classList.remove('locked'); }
+  });
+  var fb=document.getElementById(fbId);
+  if(placedTotal<allChips){ showFeedback(fb,'partial','<b>Sort them all —</b> '+(allChips-placedTotal)+' card(s) still in the tray.'); return; }
+  if(correct===allChips){ showFeedback(fb,'good','<b>All sorted correctly!</b> '+(KEY[groupId+'__msg']||'')); markDone(groupId); }
+  else{ showFeedback(fb,'bad','<b>'+correct+'/'+allChips+' correct.</b> Green-locked cards are right; move the unlocked ones to the other column and re-check.'); }
+}
+
+/* =====================================================================
+   7) INTERACTIVE NIT-DISTANCE TOOL
+   ===================================================================== */
+function nitTool(val){
+  // hair grows ~10 mm / month => ~0.33 mm/day; nits laid within 3-4mm of scalp
+  var mm=parseFloat(val);
+  var weeks=(mm/10)*4.345; // months*weeks
+  var days=Math.round((mm/10)*30);
+  document.getElementById('nitMM').textContent=mm.toFixed(1);
+  document.getElementById('nitWeeks').textContent=(days/7).toFixed(1);
+  var verdict, cls;
+  if(mm<=4){ verdict='Close to the scalp → recent / active egg-laying zone (viable eggs likely).'; cls='var(--green-deep)'; }
+  else if(mm<=10){ verdict='~2–4 weeks of growth → older infestation; many of these may be empty casings.'; cls='var(--amber)'; }
+  else { verdict='>1 cm out → long-standing or already-treated; nits this far out are almost always hatched/dead.'; cls='var(--red)'; }
+  var v=document.getElementById('nitVerdict'); v.textContent=verdict; v.style.color=cls;
+}
+
+/* =====================================================================
+   NAV highlight + tools init
+   ===================================================================== */
+document.addEventListener('DOMContentLoaded',function(){
+  // count activities present
+  var acts=document.querySelectorAll('[data-activity]');
+  window.__ACTIVITY_COUNT__ = acts.length || 1;
+  updateProgress();
+
+  // wire chips
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.setAttribute('draggable','true');
+    c.addEventListener('click',function(){ chipPick(c); });
+    c.addEventListener('dragstart',chipDragStart);
+    c.addEventListener('dragend',chipDragEnd);
+  });
+  document.querySelectorAll('.slot').forEach(function(s){
+    s.addEventListener('click',function(){ slotAccept(s); });
+    s.addEventListener('dragover',slotDragOver);
+    s.addEventListener('dragleave',slotDragLeave);
+    s.addEventListener('drop',slotDrop);
+  });
+  document.querySelectorAll('.chip-bank').forEach(function(b){
+    b.addEventListener('dragover',slotDragOver);
+    b.addEventListener('dragleave',slotDragLeave);
+    b.addEventListener('drop',bankDrop);
+    b.addEventListener('click',function(e){ if((e.target===b||e.target.classList.contains('bank-label')) && pickedChip) bankReturn(b); });
+  });
+  document.querySelectorAll('.dropzone').forEach(function(z){
+    z.addEventListener('click',function(){ bucketAccept(z); });
+    z.addEventListener('dragover',slotDragOver);
+    z.addEventListener('dragleave',slotDragLeave);
+    z.addEventListener('drop',bucketDrop);
+  });
+
+  // scroll spy
+  var links=[].slice.call(document.querySelectorAll('#navLinks a'));
+  var secs=links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+90; var idx=0;
+    secs.forEach(function(s,i){ if(s && s.offsetTop<=y) idx=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  },{passive:true});
+});
+</script>
+</body>
+</html>
